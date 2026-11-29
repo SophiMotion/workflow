@@ -1,7 +1,16 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<script src="secure-entry.js"></script>
+<script data-sophistudio-https>
+// Microphone and browser recognition require a secure origin on the public site.
+(() => {
+  if (location.protocol === 'http:' && ['sophistudio.com', 'www.sophistudio.com'].includes(location.hostname)) {
+    const secure = new URL(location.href);
+    secure.protocol = 'https:';
+    location.replace(secure.href);
+  }
+})();
+</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#07314b"><title>DUCKO 诺丁鸭 · 语音交互</title>
 <style>

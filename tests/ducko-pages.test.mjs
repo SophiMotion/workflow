@@ -15,7 +15,7 @@ test('Ducko ships the pinned upstream runtime, audio and both complete model sha
   assert.equal(manifest.sourceCommit, '792764e99ddfa9a453b86daafe452c9ad48d2f0c');
   for (const [path, hash] of Object.entries(manifest.sourceFiles)) {
     let bytes = await readFile(resolve(ducko, path));
-    if (path === 'index.html') bytes = Buffer.from(bytes.toString().replace('\n<script src="secure-entry.js"></script>', ''));
+    if (path === 'index.html') bytes = Buffer.from(bytes.toString().replace(/\n<script data-sophistudio-https>[\s\S]*?<\/script>/, ''));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), hash, path);
   }
   const models = JSON.parse(await readFile(resolve(ducko, 'models-browser/manifest.json'), 'utf8'));
@@ -75,7 +75,8 @@ test('Ducko homepage card preserves its version and creative category across hos
 
 
 test('Ducko upgrades only its public HTTP entry and preserves path, query and fragment', async () => {
-  const source = await readFile(resolve(ducko, 'secure-entry.js'), 'utf8');
+  const html = await readFile(resolve(ducko, 'index.html'), 'utf8');
+  const source = html.match(/<script data-sophistudio-https>([\s\S]*?)<\/script>/)[1];
   for (const href of ['http://sophistudio.com/ducko/?v=20261102-3#chat', 'http://www.sophistudio.com/ducko/']) {
     let destination;
     const url = new URL(href);

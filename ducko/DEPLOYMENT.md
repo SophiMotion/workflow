@@ -12,4 +12,4 @@ Use HTTPS (or localhost for development) for browser recognition and microphone 
 
 Text questions, curated answers, audio samples, language switching and manual tours run on static hosting. Optional Python APIs, cloud synthesis and voice cloning are not hosted by GitHub Pages. No server credentials or environment files are deployed. Upstream README files are retained as reference; local Python launchers remain in the source repository.
 
-The entry HTML adds `secure-entry.js` to upgrade HTTP requests on `sophistudio.com` and `www.sophistudio.com` to HTTPS. Localhost, file previews and other hosts are unchanged. The manifest stores the upstream HTML hash before this single insertion.
+The entry HTML adds an inline HTTPS guard to upgrade HTTP requests on `sophistudio.com` and `www.sophistudio.com` to HTTPS. Localhost, file previews and other hosts are unchanged. No extra network request is needed for the redirect. The manifest stores the upstream HTML hash before this single insertion.

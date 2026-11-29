@@ -124,6 +124,6 @@
     "vendor/vosk-browser/package.json": "3791983b10e46f1457a5b07b96a8bb633d9aa96d4f87e438188bd499d2390433"
   },
   "adaptations": {
-    "index.html": "Insert secure-entry.js in head to upgrade the public Ducko HTTP entry to HTTPS, preserving path, query and fragment."
+    "index.html": "Insert an inline HTTPS guard in head to upgrade the public Ducko HTTP entry without a blocking network request, preserving path, query and fragment."
   }
 }
