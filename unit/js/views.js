@@ -169,7 +169,7 @@
       { id: 'robotics', title: '机器人设计', modules: ['sophirobot', 'tanyuan', 'ae', 'sophicarv2'] },
       { id: 'simulation', title: '仿真验证', modules: ['hil', 'cfd', 'traffic-scene-lab'] },
       { id: 'manufacturing', title: '工程制造', modules: ['sophicar-formate', 'stlquote', 'weld', 'mooncake'] },
-      { id: 'creative', title: '创作体验', modules: ['santi', 'drone-formation'] }
+      { id: 'creative', title: '创作体验', modules: ['ducko', 'santi', 'drone-formation'] }
     ];
     const categoryFor = id => categories.find(category => category.modules.includes(id))?.id || '';
     const moduleCount = categories.reduce((total, category) => total + category.modules.length, 0);
@@ -195,7 +195,7 @@
         <h1>SophiStudio 工作流</h1>
         <p>${engineeringOnly ? '' : '从知识沉淀、工程研发、工程加工到内容体验，'}统一管理 SophiMotion 及相关项目的本地工具链。</p>
       </div>
-      <div class="workflow-count">${engineeringOnly ? `<strong>${moduleCount}</strong><span>/ ${moduleCount} 模块可用</span>` : '<strong>23</strong><span>/ 26 模块可用</span>'}</div>
+      <div class="workflow-count">${engineeringOnly ? `<strong>${moduleCount}</strong><span>/ ${moduleCount} 模块可用</span>` : '<strong>24</strong><span>/ 27 模块可用</span>'}</div>
     </section>
 
     ${engineeringOnly ? `
@@ -279,6 +279,7 @@ ${engineeringOnly ? `
         ${projectCard("cfd", "CFD", "SophiCar V2 的空气动力学仿真模块。", "cfd/dist/index.html", "air", "可直接使用", true)}
         ${projectCard("traffic-scene-lab", "交通场景实验室地图", "三维场景装配、车辆路径演示、赛车赛道与多路面测试道路。", "worldlabstest/worldlabstestv2.html", "map", "本地地图 · 可直接打开")}
         ${projectCard("mooncake", "Mooncake 月饼定制工坊", "月饼尺寸、花纹与文字定制，三维预览及 Fusion 模具建模。", "mooncake/mooncake/Mooncake.html", "bakery_dining", "离线设计 · Fusion 插件联动")}
+        ${projectCard("ducko", "DUCKO 诺丁鸭语音交互", "中英文语音问答、三种声线试听与校园导览，支持浏览器本地识别和有限追问。", "ducko/?v=20261102-3", "record_voice_over", "语音问答与导览演示")}
         ${projectCard("santi", "三体漫游", "基于《三体》策展方案的第三人称虚拟展馆，探索 13 个展区与文明抉择。", "santi/santi.html", "travel_explore", "离线体验 · 键盘与鼠标漫游")}
       ${engineeringOnly ? '' : `
       </div>
