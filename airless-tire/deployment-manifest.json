@@ -1,0 +1,32 @@
+{
+  "sourceRepository": "https://github.com/redring25/Airless-tire-design-",
+  "sourceCommit": "b0d40fe99d66fe8c5edc718fa8eaabd2685a6411",
+  "sourceDirectory": "docs",
+  "publicPath": "/airless-tire/",
+  "files": {
+    "app.js": {
+      "sha256": "a740abc22dffb803159fa7267bd672c891bcd1c03af90a454b560007404d1c6a",
+      "bytes": 13056
+    },
+    "downloads/SophiStudio-Airless-Tire-Configurator.zip": {
+      "sha256": "b1bea315512ae5c01fe7b76f18c83b328b17b692d8537264825dfaee3a2471b3",
+      "bytes": 16344
+    },
+    "index.html": {
+      "sha256": "45073a6d26215e601a6c4c1e92868903c84e71260c9949b30f201f0cc2dc9ec5",
+      "bytes": 14457
+    },
+    "quotation.js": {
+      "sha256": "fbe2ca50cb45f6870f6a1b58dc966d49f5f31b7686d6a103997c4318485a1fc2",
+      "bytes": 5389
+    },
+    "static-mode.js": {
+      "sha256": "db8a7e9d6423a9610b65f7957202475bed13b61e4b6972e2cd0330d99d9940c3",
+      "bytes": 1159
+    },
+    "styles.css": {
+      "sha256": "3bc58c26f9150aa9554b1d08dae9714926c6933ff577f9652c7726bb6a7b5d5e",
+      "bytes": 9871
+    }
+  }
+}

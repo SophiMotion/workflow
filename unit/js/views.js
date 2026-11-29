@@ -167,8 +167,8 @@
     const categories = [
       { id: 'learning', title: '教育课程', modules: ['fab'] },
       { id: 'robotics', title: '机器人设计', modules: ['sophirobot', 'tanyuan', 'ae', 'sophicarv2'] },
-      { id: 'simulation', title: '仿真验证', modules: ['hil', 'cfd', 'traffic-scene-lab'] },
-      { id: 'manufacturing', title: '工程制造', modules: ['sophicar-formate', 'stlquote', 'weld', 'mooncake'] },
+      { id: 'simulation', title: '仿真验证', modules: ['hil', 'sophikart', 'cfd', 'traffic-scene-lab'] },
+      { id: 'manufacturing', title: '工程制造', modules: ['pcb', 'airless-tire', 'sophicar-formate', 'stlquote', 'weld', 'mooncake'] },
       { id: 'creative', title: '创作体验', modules: ['ducko', 'santi', 'drone-formation'] }
     ];
     const categoryFor = id => categories.find(category => category.modules.includes(id))?.id || '';
@@ -195,7 +195,7 @@
         <h1>SophiStudio 工作流</h1>
         <p>${engineeringOnly ? '' : '从知识沉淀、工程研发、工程加工到内容体验，'}统一管理 SophiMotion 及相关项目的本地工具链。</p>
       </div>
-      <div class="workflow-count">${engineeringOnly ? `<strong>${moduleCount}</strong><span>/ ${moduleCount} 模块可用</span>` : '<strong>24</strong><span>/ 27 模块可用</span>'}</div>
+      <div class="workflow-count">${engineeringOnly ? `<strong>${moduleCount}</strong><span>/ ${moduleCount} 模块可用</span>` : '<strong>27</strong><span>/ 30 模块可用</span>'}</div>
     </section>
 
     ${engineeringOnly ? `
@@ -267,6 +267,7 @@ ${engineeringOnly ? `
         </a>`}
         ${projectCard("ae", "AE · Auto Engineering", "机器人需求梳理、硬件选型、接线与程序设计，提供三维预览和部署流程体验。", "ae/?project=public-sophicore-wave", "account_tree", "公开体验版")}
         ${projectCard("sophicarv2", "SophiCar V2", "底盘设计与仿真基础。", "sophicarv2/index.html", "directions_car", "可直接使用")}
+        ${projectCard("sophikart", "SophiKart 卡丁车驾驶实验", "干湿路面制动对比、越野悬架与绕桩驾驶，探索路况和车辆动态。", "sophikart/", "sports_motorsports", "驾驶与悬架交互实验")}
         ${projectCard("hil", "HIL 车辆硬件在环检测", "车辆动力学仿真、实验室三维预览、试验任务与实时遥测分析。", "http://127.0.0.1:8247/hil.html", "speed", "浏览器仿真 · 本地工具桥接")}
         ${engineeringOnly ? '' : `
         <article class="workflow-card" data-module="sophicar-stl-f3d" data-status="planned">
@@ -275,6 +276,8 @@ ${engineeringOnly ? `
           <span class="wf-disabled" aria-disabled="true">暂未开放</span>
         </article>`}
         ${projectCard("sophicar-formate", "SophiCAD Bridge", "检查 F3D 装配并导出 STL、URDF 工程数据。", "http://127.0.0.1:4173/studio/sophicar-formate/web/dist/index.html", "conversion_path", "可直接使用")}
+        ${projectCard("pcb", "PCB 外壳设计工作台", "导入 STEP 电路板模型，自由设计外壳、安装孔与开口，并导出制造文件。", "pcb/", "developer_board", "浏览器内参数设计")}
+        ${projectCard("airless-tire", "Airless Tire 无气轮胎设计", "四种轮胎结构的二维参数预览，支持手工重量报价与 Fusion 插件下载。", "airless-tire/", "tire_repair", "二维设计与制造报价")}
         ${projectCard("stlquote", "STL Quote", "工程模型分析与制造报价。", "stlquote/index.html", "request_quote", "可直接使用")}
         ${projectCard("cfd", "CFD", "SophiCar V2 的空气动力学仿真模块。", "cfd/dist/index.html", "air", "可直接使用", true)}
         ${projectCard("traffic-scene-lab", "交通场景实验室地图", "三维场景装配、车辆路径演示、赛车赛道与多路面测试道路。", "worldlabstest/worldlabstestv2.html", "map", "本地地图 · 可直接打开")}

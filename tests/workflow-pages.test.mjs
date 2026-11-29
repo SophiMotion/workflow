@@ -18,7 +18,7 @@ function cards(base) {
 test('hosted cards use shipped entries and the designated external project sites', async () => {
   for (const base of ['https://sophimotion.github.io/workflow/', 'https://example.com/tools/workflow/', 'https://sophistudio.com/']) {
     const links = cards(base);
-    assert.equal(links.length, 15);
+    assert.equal(links.length, 18);
     assert.equal(links.some(({ id }) => id === 'skatechassis'), false);
     for (const { id, href } of links) {
       const externalProjects = {

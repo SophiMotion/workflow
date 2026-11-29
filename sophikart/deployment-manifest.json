@@ -1,0 +1,60 @@
+{
+  "sourceRepository": "https://github.com/nikinic-88/SophiKart",
+  "sourceCommit": "fcf8878ff9c6318a7c231932a16e8ea3b2d72588",
+  "sourceDirectory": ".",
+  "publicPath": "/sophikart/",
+  "files": {
+    "README.md": {
+      "sha256": "7f3de880bdc44b86f87ae2d17b94aa301c2e9ca647c5db2bec4a499da02fae7f",
+      "bytes": 149
+    },
+    "drive.js": {
+      "sha256": "6979ff45d200a77e63eb1c90a1261a9d1800d5e04675d146c1d288321378dab2",
+      "bytes": 9497
+    },
+    "experiments.js": {
+      "sha256": "c2f94607b9bb04d1f96d4c9b7a24310fef849d50980fd9ec5d05a7ec1b3630d9",
+      "bytes": 12963
+    },
+    "index.html": {
+      "sha256": "bd2d8e41c4faf09fe837372f9595ab971df1b7fa7ec7a35f6e183ea7b20e70e3",
+      "bytes": 2273
+    },
+    "parts/arm.webp": {
+      "sha256": "50ca475ffa174c7809847a05e7a39418346f4e515f93686c78bbebea88e20722",
+      "bytes": 2124
+    },
+    "parts/body.webp": {
+      "sha256": "a8333f6188529545259e0c009ffab0ae467997bfab7c32626eb954c4c1dd38c1",
+      "bytes": 28866
+    },
+    "parts/damper.webp": {
+      "sha256": "598f98a781d9d7d05127baad30cd2aa4327e7d5678e9861f5256098e05cc79ee",
+      "bytes": 1792
+    },
+    "parts/frame.webp": {
+      "sha256": "a185226db63354746af732cd660c476623c263ee12e70d90ef30319db5476856",
+      "bytes": 12070
+    },
+    "parts/geometry.js": {
+      "sha256": "4873bc2fc21ed67f056ab68b98e3637d07e11d6106d6296f4f3a39424b5273e4",
+      "bytes": 293
+    },
+    "parts/wheel.webp": {
+      "sha256": "40d946ea745ab996732c589445842addba9c11653beacf12ba81270153d69872",
+      "bytes": 1456
+    },
+    "slalom.html": {
+      "sha256": "6da5a6a869ad0dc2ae304f8ff166829eb217680f0007f38771313b1cbd5df2ff",
+      "bytes": 1727
+    },
+    "slalom.js": {
+      "sha256": "274a61082f38e88fa62b0263bbac3bdbb6d4b2bde9b8007630249bc13b892684",
+      "bytes": 5238
+    },
+    "studio.css": {
+      "sha256": "22e75947d232265dd776172b584e080f34e4fe2965aad03e55595addbac4f384",
+      "bytes": 4286
+    }
+  }
+}

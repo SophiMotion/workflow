@@ -1,0 +1,12 @@
+{
+  "sourceRepository": "https://github.com/xhijist/pcb-v2",
+  "sourceCommit": "0a311bde72c1a60e5fbf8a03cbdfa26289147dff",
+  "sourceDirectory": ".",
+  "publicPath": "/pcb/",
+  "files": {
+    "index.html": {
+      "sha256": "0028f4e7797837655e7cb75d59af3079af8b3ad2fad34ac7be1dc0f29b7b4009",
+      "bytes": 11263735
+    }
+  }
+}

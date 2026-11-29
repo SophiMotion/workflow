@@ -67,9 +67,9 @@ test('workflow assigns every published project to one of five categories with co
   vm.runInNewContext(await readFile(resolve(root, 'unit/js/views.js'), 'utf8'), context);
   const html = context.window.PFXViews.renderWorkflow();
   const projects = [...html.matchAll(/data-module="([^"]+)" data-category="([^"]+)"/g)].map(([, id, category]) => ({ id, category }));
-  assert.equal(projects.length, 15);
-  assert.equal(new Set(projects.map(({ id }) => id)).size, 15);
-  const counts = { learning: 1, robotics: 4, simulation: 3, manufacturing: 4, creative: 3 };
+  assert.equal(projects.length, 18);
+  assert.equal(new Set(projects.map(({ id }) => id)).size, 18);
+  const counts = { learning: 1, robotics: 4, simulation: 4, manufacturing: 6, creative: 3 };
   for (const [category, count] of Object.entries(counts)) {
     assert.equal(projects.filter(project => project.category === category).length, count);
     assert.match(html, new RegExp(`data-workflow-filter="${category}"[^>]*>[^<]*<span>${count}</span>`));
