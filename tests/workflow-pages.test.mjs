@@ -64,6 +64,10 @@ test('SophiAtom opens its shipped workbench and uses a project screenshot', asyn
   const entry = html.match(/<script type="module" crossorigin src="\.\/(assets\/[^"]+\.js)"><\/script>/)?.[1];
   assert.ok(entry, 'the hosted app must load its build from a relative URL');
   await access(resolve(root, 'sophiatom', entry));
+  await access(resolve(root, 'sophiatom/downloads/servo-workshop.zip'));
+  for (const board of ['makerfire-c6', 'makerfire-s3']) {
+    await access(resolve(root, 'sophiatom/firmware', board, 'source.zip'));
+  }
 });
 
 // Validate the deployed artifact rather than a second copy of its physics model.
