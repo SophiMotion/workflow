@@ -67,9 +67,9 @@ test('workflow assigns every published project to one of five categories with co
   vm.runInNewContext(await readFile(resolve(root, 'unit/js/views.js'), 'utf8'), context);
   const html = context.window.PFXViews.renderWorkflow();
   const projects = [...html.matchAll(/data-module="([^"]+)" data-category="([^"]+)"/g)].map(([, id, category]) => ({ id, category }));
-  assert.equal(projects.length, 21);
-  assert.equal(new Set(projects.map(({ id }) => id)).size, 21);
-  const counts = { learning: 1, robotics: 6, simulation: 4, manufacturing: 7, creative: 3 };
+  assert.equal(projects.length, 22);
+  assert.equal(new Set(projects.map(({ id }) => id)).size, 22);
+  const counts = { learning: 1, robotics: 7, simulation: 4, manufacturing: 7, creative: 3 };
   for (const [category, count] of Object.entries(counts)) {
     assert.equal(projects.filter(project => project.category === category).length, count);
     assert.match(html, new RegExp(`data-workflow-filter="${category}"[^>]*>[^<]*<span>${count}</span>`));
@@ -77,5 +77,6 @@ test('workflow assigns every published project to one of five categories with co
   assert.equal(projects.find(project => project.id === 'fab').category, 'learning');
   assert.equal(projects.find(project => project.id === 'hil').category, 'simulation');
   assert.equal(projects.find(project => project.id === 'tanyuan').category, 'robotics');
+  assert.equal(projects.find(project => project.id === 'sophiatom').category, 'robotics');
   for (const { id } of projects) await access(resolve(root, `assets/workflow-previews/${id}.jpg`));
 });
