@@ -1,6 +1,17 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script data-sophistudio-https>
+// Web Crypto in the STL worker requires a secure public origin.
+(() => {
+  if (location.protocol === 'http:' && ['sophistudio.com', 'www.sophistudio.com'].includes(location.hostname)) {
+    const secure = new URL(location.href);
+    secure.protocol = 'https:';
+    location.replace(secure.href);
+  }
+})();
+</script>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
