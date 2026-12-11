@@ -2,7 +2,7 @@
   "source": "https://github.com/SophiMotion/karting",
   "commit": "b41a062fdf5fb8906be517ae93c3b73a78304bec",
   "files": {
-    "index.html": "5af9b5dc10c16a63499f35014ad76e38501d1a8a7a48ca0f3e6a3a409112cb54",
+    "index.html": "1d1825f03f0bab5c64f4749f1c7c9d3b655acb9eaa29582da113c4f2319e519b",
     "studio.css": "22e75947d232265dd776172b584e080f34e4fe2965aad03e55595addbac4f384",
     "slalom.html": "6da5a6a869ad0dc2ae304f8ff166829eb217680f0007f38771313b1cbd5df2ff",
     "README.md": "d86df7e469a75eb45d4b308251ff33d6b264ce0d19c2df0df941221cd53410d1",
@@ -28,5 +28,9 @@
     "parts/frame.webp": "a185226db63354746af732cd660c476623c263ee12e70d90ef30319db5476856",
     "parts/damper.webp": "598f98a781d9d7d05127baad30cd2aa4327e7d5678e9861f5256098e05cc79ee",
     "parts/geometry.js": "4873bc2fc21ed67f056ab68b98e3637d07e11d6106d6296f4f3a39424b5273e4"
-  }
+  },
+  "upstreamEntrySha256": "5af9b5dc10c16a63499f35014ad76e38501d1a8a7a48ca0f3e6a3a409112cb54",
+  "adaptations": [
+    "Shared spatial deformation keeps body, trim and wheel-arch seams together when resizing."
+  ]
 }

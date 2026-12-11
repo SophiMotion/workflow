@@ -271,7 +271,7 @@ for(const part of parts){
 }
 
 const shapePanel = document.createElement('section');
-shapePanel.innerHTML = '<h2>Shell dimensions</h2><div class="viz-controls" id="shell-dimensions"></div><p class="method">Ranges update with your settings. Each selectable combination was checked against the stationary frame mesh. The minimum tyre gap adjusts with fender width for Â±35Â° front steering and 0â€“70 mm rise, with 2 mm of modeled clearance. Recheck panel seams after resizing.</p>';
+shapePanel.innerHTML = '<h2>Shell dimensions</h2><div class="viz-controls" id="shell-dimensions"></div><p class="method">Body panels and wheel arches stay connected as dimensions change. Wheel centres stay fixed. The tyre-gap limits follow the original steering envelope (±35° steering, 0–70 mm rise); resized body-to-frame and tyre clearance still requires a fresh check.</p>';
 root.querySelector('aside').prepend(shapePanel);
 const allBody = meshes.filter(mesh => mesh.userData.group === 'shell' && !mesh.userData.name.includes('fender'));
 const shellBox = new THREE.Box3();
@@ -349,26 +349,45 @@ const wheelPivots={
  Front_L:[-402.68868,-518.12752,-31.89907],Front_R:[402.68868,-518.12752,-31.89907],
  Rear_L:[-382.5,427.5,-51.89907],Rear_R:[382.5,427.5,-51.89907]
 };
+// Use one spatial deformation for every shell panel, including trim.
+// Near an arch the body follows its wheel-centred deformation; farther away
+// the deformation blends smoothly into the requested body dimensions.
+const archPoints = Object.keys(wheelPivots).map(name => ({
+ pivot: wheelPivots[name],
+ points: meshes.filter(m => m.userData.name.startsWith(name+'_fender'))
+   .flatMap(m => Array.from(m.geometry.attributes.position.array))
+}));
+function archBinding(x,y,z) {
+ let nearest=-1, distance=Infinity;
+ archPoints.forEach(({points},index)=>{
+  for(let i=0;i<points.length;i+=3){
+   const d=Math.hypot(x-points[i],y-points[i+1],z-points[i+2]);
+   if(d<distance){distance=d;nearest=index;}
+  }
+ });
+ const t=Math.max(0,Math.min(1,(distance-35)/160));
+ return {pivot:archPoints[nearest].pivot,weight:1-t*t*(3-2*t)};
+}
 const editableShell = meshes.filter(mesh=>mesh.userData.group==='shell').map(mesh=>{
- const pivot=wheelPivots[mesh.userData.name.split('_fender')[0]];
- return {mesh,pivot,original:mesh.geometry.attributes.position.array.slice()};
+ const original=mesh.geometry.attributes.position.array.slice();
+ const bindings=[];
+ for(let i=0;i<original.length;i+=3) bindings.push(archBinding(original[i],original[i+1],original[i+2]));
+ return {mesh,bindings,original};
 });
 function reshapeShell(){
  resized=definitions.some(([key, , base])=>dimensions[key]!==base);
  const [sx,sy,sz]=['bodyWidth','bodyLength','bodyHeight'].map((key,i)=>dimensions[key]/definitions[i+2][2]);
- for(const {mesh,pivot,original} of editableShell){
+ for(const {mesh,bindings,original} of editableShell){
   const geometry=mesh.geometry;
   const positions=geometry.attributes.position;
   for(let i=0;i<positions.count;i++){
    const k=i*3,[x,y,z]=[original[k],original[k+1],original[k+2]];
-   if(pivot){
-    const [px,py,pz]=pivot;
-    const radius=Math.hypot(y-py,z-pz);
-    const ratio=radius?(radius+dimensions.clearance-115)/radius:1;
-    positions.setXYZ(i,px+(x-px)*dimensions.fenderWidth/185,py+(y-py)*ratio,pz+(z-pz)*ratio);
-   }else{
-    positions.setXYZ(i,shellCentre.x+(x-shellCentre.x)*sx,shellCentre.y+(y-shellCentre.y)*sy,shellBox.min.z+(z-shellBox.min.z)*sz);
-   }
+   const {pivot:[px,py,pz],weight}=bindings[i];
+   const radius=Math.hypot(y-py,z-pz);
+   const ratio=radius?(radius+dimensions.clearance-115)/radius:1;
+   const body=[shellCentre.x+(x-shellCentre.x)*sx,shellCentre.y+(y-shellCentre.y)*sy,shellBox.min.z+(z-shellBox.min.z)*sz];
+   const arch=[px+(x-px)*dimensions.fenderWidth/185,py+(y-py)*ratio,pz+(z-pz)*ratio];
+   positions.setXYZ(i,...body.map((value,axis)=>value+(arch[axis]-value)*weight));
   }
   positions.needsUpdate=true;
   geometry.computeVertexNormals();geometry.computeBoundingBox();geometry.computeBoundingSphere();

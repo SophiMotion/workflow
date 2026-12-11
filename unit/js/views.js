@@ -256,19 +256,21 @@ ${engineeringOnly ? `
       </header>
       <div class="workflow-rail engineering-rail">
     `}
+        ${projectCard("fab", "Fab 科技学习", "校园问题驱动的科学探究，连接 20 周课程、数字制造、历届作品与建模竞赛。", "fab/", "school", "课程与项目实践")}
+        ${projectCard("sophirobot", "SophiRobot V2 三维机器人工作台", "机器人参数与外观配置、关节动作预览、BOM 报价及 STEP 模型导出。", "https://sophimotion.github.io/sophirobotv2/", "precision_manufacturing", "在线工作台")}
+        ${projectCard("tanyuan", "FoldBot 折叠机器人模拟控制台", "履带底盘驱动、双板折叠与六轴机械臂姿态模拟，支持三维预览和离线体验。", "https://sophimotion.github.io/tanyuan/?v=20261020-camera-v3", "smart_toy", "浏览器模拟 · 无需连接实物")}
+        ${projectCard("ae", "AE · Auto Engineering", "机器人需求梳理、硬件选型、接线与程序设计，提供三维预览和部署流程体验。", "ae/?project=public-sophicore-wave", "account_tree", "公开体验版")}
+        ${projectCard("ducko", "DUCKO 诺丁鸭语音交互", "中英文语音问答、三种声线试听与校园导览，支持浏览器本地识别和有限追问。", "ducko/?v=20261102-3", "record_voice_over", "语音问答与导览演示")}
+        ${projectCard("weld", "机械臂焊接", "机器人焊接工作站、焊道策略、温度场与焊后风险分析。", "weld/weld.html", "precision_manufacturing", "可交互演示 · 本地直接打开")}
         ${projectCard("pen", "Pen 个性化刻字笔", "自定义刻字，浏览器内生成笔身 STL，支持空白笔身与多语言界面。", "pen/", "design_services", "在线设计")}
         ${projectCard("karting", "Karting 卡丁车外观配置", "调整车身尺寸、挡泥板与配色，查看转向、悬架和装配间隙。", "karting/", "design_services", "在线设计")}
         ${projectCard("rc", "SophiRC 遥控车设计", "六款遥控车三维预览、尺寸设计实验室及车壳与底盘 CAD 下载。", "rc/", "design_services", "在线设计")}
-        ${projectCard("fab", "Fab 科技学习", "校园问题驱动的科学探究，连接 20 周课程、数字制造、历届作品与建模竞赛。", "fab/", "school", "课程与项目实践")}
         ${projectCard("skatechassis", "SkateChassis 机器人工作台", "参数设计、BOM 核价、报价、协作 PRD 与 ROS / Fusion 工程导出。", "http://127.0.0.1:4173/", "smart_toy", "点击自动启动本机服务")}
-        ${projectCard("sophirobot", "SophiRobot V2 三维机器人工作台", "机器人参数与外观配置、关节动作预览、BOM 报价及 STEP 模型导出。", "https://sophimotion.github.io/sophirobotv2/", "precision_manufacturing", "在线工作台")}
-        ${projectCard("tanyuan", "FoldBot 折叠机器人模拟控制台", "履带底盘驱动、双板折叠与六轴机械臂姿态模拟，支持三维预览和离线体验。", "https://sophimotion.github.io/tanyuan/?v=20261020-camera-v3", "smart_toy", "浏览器模拟 · 无需连接实物")}
         ${engineeringOnly ? '' : `
         <a class="workflow-card" data-module="prd" data-status="ready" href="prd/prd.html">
           <div class="wf-icon"><span class="ms">assignment</span></div>
           <div class="wf-copy"><h3>PRD / SOW 项目驾驶舱</h3><p>需求、计划、预算、交付与验收的一体化项目管理。</p><small>可直接使用</small></div>
         </a>`}
-        ${projectCard("ae", "AE · Auto Engineering", "机器人需求梳理、硬件选型、接线与程序设计，提供三维预览和部署流程体验。", "ae/?project=public-sophicore-wave", "account_tree", "公开体验版")}
         ${projectCard("sophicarv2", "SophiCar V2", "底盘设计与仿真基础。", "sophicarv2/index.html", "directions_car", "可直接使用")}
         ${projectCard("sophikart", "SophiKart 卡丁车驾驶实验", "干湿路面制动对比、越野悬架与绕桩驾驶，探索路况和车辆动态。", "sophikart/", "sports_motorsports", "驾驶与悬架交互实验")}
         ${projectCard("hil", "HIL 车辆硬件在环检测", "车辆动力学仿真、实验室三维预览、试验任务与实时遥测分析。", "http://127.0.0.1:8247/hil.html", "speed", "浏览器仿真 · 本地工具桥接")}
@@ -285,7 +287,6 @@ ${engineeringOnly ? `
         ${projectCard("cfd", "CFD", "SophiCar V2 的空气动力学仿真模块。", "cfd/dist/index.html", "air", "可直接使用", true)}
         ${projectCard("traffic-scene-lab", "交通场景实验室地图", "三维场景装配、车辆路径演示、赛车赛道与多路面测试道路。", "worldlabstest/worldlabstestv2.html", "map", "本地地图 · 可直接打开")}
         ${projectCard("mooncake", "Mooncake 月饼定制工坊", "月饼尺寸、花纹与文字定制，三维预览及 Fusion 模具建模。", "mooncake/mooncake/Mooncake.html", "bakery_dining", "离线设计 · Fusion 插件联动")}
-        ${projectCard("ducko", "DUCKO 诺丁鸭语音交互", "中英文语音问答、三种声线试听与校园导览，支持浏览器本地识别和有限追问。", "ducko/?v=20261102-3", "record_voice_over", "语音问答与导览演示")}
         ${projectCard("santi", "三体漫游", "基于《三体》策展方案的第三人称虚拟展馆，探索 13 个展区与文明抉择。", "santi/santi.html", "travel_explore", "离线体验 · 键盘与鼠标漫游")}
       ${engineeringOnly ? '' : `
       </div>
@@ -298,7 +299,6 @@ ${engineeringOnly ? `
       </header>
       <div class="workflow-rail">
       `}
-        ${projectCard("weld", "机械臂焊接", "机器人焊接工作站、焊道策略、温度场与焊后风险分析。", "weld/weld.html", "precision_manufacturing", "可交互演示 · 本地直接打开")}
       ${engineeringOnly ? '' : `
       </div>
     </section>
