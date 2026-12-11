@@ -16,10 +16,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Perzonalize Pen | ProFabX</title>
-  <link rel="stylesheet" href="./pen-customizer/style.css?v=20261212-3">
+  <link rel="stylesheet" href="./pen-customizer/style.css?v=20261212-4">
   <script defer src="./pen-customizer/vendor/three/three.min.js"></script>
   <script defer src="./pen-customizer/vendor/three/OrbitControls.js"></script>
-  <script type="module" src="./pen-customizer/app.js?v=20261212-3"></script>
+  <script type="module" src="./pen-customizer/app.js?v=20261212-4"></script>
 </head>
 <body>
   <header class="masthead">
@@ -43,7 +43,7 @@
       <section class="preview" aria-labelledby="preview-title">
         <h2 id="preview-title" data-i18n="preview">Pen preview</h2>
         <div id="pen-viewer" role="img" aria-label="Interactive 3D pen preview"></div>
-        <div class="preview-toolbar"><button type="button" id="engraving-view">Engraving detail</button><button type="button" id="reset-view">Reset view</button></div>
+        <div class="preview-toolbar"><select id="assembly-mode" aria-label="Assembly view"><option value="assembled">Complete pen</option><option value="body">Body only</option><option value="exploded">Exploded parts</option></select><button type="button" id="engraving-view">Engraving detail</button><button type="button" id="reset-view">Reset view</button></div>
         <p id="preview-status" role="status" aria-live="polite">Loading 3D model…</p>
         <span class="preview-caption" id="preview-help">Drag to rotate · Scroll to zoom</span>
       </section>
@@ -63,6 +63,13 @@
           <a id="stl-link" data-i18n="download" download>Download STL</a>
           <code id="stl-path"></code>
         </div>
+        <div class="part-downloads">
+          <h3 id="parts-title">Separate parts</h3>
+          <a id="nose-download" href="./pen-customizer/parts/pen-nose.stl" download>Download threaded nose STL</a>
+          <a id="tip-download" href="./pen-customizer/parts/metal-tip-reference.stl" download>Download metal tip reference STL</a>
+          <p id="parts-note">The nose uses the original threaded CAD. The metal tip is a refill reference; use a compatible refill. Test printed thread fit before assembly.</p>
+        </div>
+
       </section>
     </div>
   </main>

@@ -1,4 +1,4 @@
-import { createPenViewer } from './preview3d.mjs?v=20261212-3';
+import { createPenViewer } from './preview3d.mjs?v=20261212-4';
 import { messages } from './locales.mjs';
 
 const language = document.querySelector('#language');

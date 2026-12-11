@@ -128,3 +128,9 @@ button { width: 100%; padding: .65rem .8rem; line-height: 1.22; cursor: pointer;
 @media(max-width:700px) { .preview { min-height:23rem; } .preview h2{left:1rem;} .preview-caption {font-size:.7rem;left:1rem;right:1rem;} }
 
 @media(max-width:700px){.preview-toolbar{top:3.5rem;left:1rem;right:auto}.preview-toolbar button{font-size:.8rem}}
+
+.preview-toolbar{flex-wrap:wrap;justify-content:flex-end;max-width:75%}
+.preview-toolbar select{background:#111b2c;color:var(--ink);border:1px solid #657796;border-radius:.5rem;padding:.4rem;font:inherit;font-size:.85rem;max-width:100%}
+.part-downloads{margin-top:1.4rem;border-top:1px solid var(--line);padding-top:.8rem}
+.part-downloads h3{font-size:1rem}.part-downloads a{display:block;color:#8ab4f8;margin:.6rem 0;font-size:.9rem}.part-downloads p{font-size:.8rem;color:var(--muted);line-height:1.5}
+@media(max-width:700px){.preview-toolbar{max-width:calc(100% - 2rem);justify-content:flex-start}.preview{min-height:26rem}}
