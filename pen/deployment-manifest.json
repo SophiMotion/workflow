@@ -2,7 +2,7 @@
   "source": "https://github.com/SophiMotion/pen",
   "commit": "b569126a2c801797bc2babd89e1b18270898bb1e",
   "files": {
-    "index.html": "a5bab30c4237d703806c588fa955c3b305035fb381ffcc9e6c80990c66730915",
+    "index.html": "5019bfa706b6cce81db205d3877ebfcdc85f589ea233e8ada87070f6b6a87b4e",
     "Pen_engraved_insert_2027_Bob.step": "7491f552f5e7c4b755b47145dbd7aa9d63d2daa317f2971a0cbfbfbc08ad9e00",
     "README.md": "5404900675a46e08e93491c80927841ebaa407fc51c2c37b384ef3727ca46652",
     ".nojekyll": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
@@ -16,22 +16,28 @@
     "pen-customizer/profabx.png": "d1fc5ed08ec2aa6732e05e5a7ce2b7ec931641240e8d76e3b298e0328cbb9898",
     "pen-customizer/README.md": "f6fbbc7bc99a1c594b3bd64978f449363cd085d06ae154297eecfe3108b42956",
     "pen-customizer/pen-mesh.mjs": "7747f7e9e0298349978908434b83f4fe1799687e218a8fc644bc0fcdbcabbb1b",
-    "pen-customizer/style.css": "9445912dc37b7609170e57dcb3130da3e9bcbf682086fc42017947f1f3f95b80",
+    "pen-customizer/style.css": "74126756ab0f9b38ef97b18c5213bb1960706487b8d14fcfa3b90c7e8ee836c6",
     "pen-customizer/server.mjs": "e8cbdcf1210dda6258646646ec6f503096295d944dbc4ecef93df17ed5c28d95",
     "pen-customizer/blank-insert.json": "4a68188ed950087dec34d1c50bd439b7e35144c769419881e668fd9090424fad",
     "pen-customizer/stl-layout.mjs": "8674bb81e6cc0b2012cc74c87c951da897783f2863b49bcf4056d131510807d9",
     "pen-customizer/locales.mjs": "c6fa8ed24baa3874c19faa4aba6c913967fb262d90adfb53341a609a05d2994a",
-    "pen-customizer/app.js": "a80adc34ed8f77c00678238eee549649675fa4f69af00fe21e57c8c2990e1fcc",
+    "pen-customizer/app.js": "5c9415f8028669658d710ea12ce441cbc69357bf152568e66d398d5ec2df864f",
     "pen-customizer/vendor/opentype/LICENSE": "a5b87c9bc191e7f9c06b07bd7cbbed3ed846dfdb50e859484b2c245aa1ab2e61",
     "pen-customizer/vendor/opentype/dist/opentype.module.js": "8d79d17388114a29d74681dfaed84068b1d7d9b4e39a9544fb6406d25579ad8f",
     "pen-customizer/vendor/noto/NotoSansCJKsc-Regular.otf": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
     "pen-customizer/vendor/noto/LICENSE": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
     "pen-customizer/vendor/manifold/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
     "pen-customizer/vendor/manifold/manifold.js": "ca3c8a88df63bb3083013d1eb7f700bf23216594f6e98a2566e34f55d7341ce8",
-    "pen-customizer/vendor/manifold/manifold.wasm": "b172438703ef72dea983481a9a0328d43a9f09e224f6ab093e7bbc99f4372314"
+    "pen-customizer/vendor/manifold/manifold.wasm": "b172438703ef72dea983481a9a0328d43a9f09e224f6ab093e7bbc99f4372314",
+    "pen-customizer/preview3d.mjs": "1126ce0cf4e8996b4c5b8795898601b7a0e797137d3ffc2eb22a710bd0345195",
+    "pen-customizer/preview-worker.mjs": "b0502f0dfd7b1ec0c2e4a463b21d0f0f190411fb84b52583671608fd34b32247",
+    "pen-customizer/stl-preview.mjs": "a7cb36a077d4f5d37d2ad81e0bbed767285ebe50a89ccb34d01f495eb06d3151",
+    "pen-customizer/vendor/three/three.min.js": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+    "pen-customizer/vendor/three/OrbitControls.js": "02bb4ade710f3e607329e37a21f098bc3ac70eb6e33daf8a65e79f4db785e7b2"
   },
   "adaptations": {
-    "index.html": "Upgrade public HTTP entry to HTTPS before loading the STL worker."
+    "index.html": "Upgrade public HTTP entry to HTTPS before loading the STL worker.",
+    "preview3d": "Interactive exact STL preview with rotation, zoom, engraving close-up, responsive layout and generated-mesh updates."
   },
   "upstreamEntrySha256": "677cabb4ec2133be22b9b5a1dadee0d8847e052fb64c2da0e4966f880472bb30"
 }

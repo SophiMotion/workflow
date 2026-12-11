@@ -1,8 +1,9 @@
+import { createPenViewer } from './preview3d.mjs?v=20261212-3';
 import { messages } from './locales.mjs';
 
 const language = document.querySelector('#language');
 const input = document.querySelector('#engraving');
-const preview = document.querySelector('#preview-text');
+const viewer = createPenViewer();
 const count = document.querySelector('#count');
 const feedback = document.querySelector('#feedback');
 const form = document.querySelector('#engraving-form');
@@ -29,20 +30,12 @@ function setLanguage(value) {
   render();
 }
 
-function fitPreview() {
-  preview.style.removeProperty('transform');
-  const available = preview.parentElement.clientWidth - 4;
-  if (preview.offsetWidth > available) {
-    preview.style.transform = `scale(${Math.max(0, available) / preview.offsetWidth})`;
-  }
-}
-
 function render() {
   const copy = messages[locale];
   const text = input.value.trim();
   const length = Array.from(text).length;
   const tooLong = length > maxCharacters;
-  preview.textContent = text;
+  viewer.setText(text, locale);
   count.textContent = `${length} / ${maxCharacters}`;
   count.classList.toggle('over-limit', tooLong);
   input.setCustomValidity(tooLong ? copy.limit : '');
@@ -55,7 +48,7 @@ function render() {
   } else {
     delete feedback.dataset.error;
   }
-  fitPreview();
+
 }
 
 function statusMessage(copy) {
@@ -112,6 +105,7 @@ async function generateStl(text) {
     stlPath.textContent = file.path ?? '';
     stlResult.hidden = false;
     status = { key: localServer ? 'saved' : 'ready' };
+    viewer.load(file.url, text);
   } catch (error) {
     const detail = error.message;
     status = { key: 'error', error: true, detail };
@@ -139,7 +133,7 @@ form.addEventListener('submit', event => {
   event.preventDefault();
   if (!generate.disabled) generateStl(input.value.trim());
 });
-new ResizeObserver(fitPreview).observe(document.querySelector('.plate'));
+
 let savedLanguage;
 try {
   savedLanguage = localStorage.getItem(languageKey);
@@ -147,3 +141,4 @@ try {
   // Use English when storage is unavailable.
 }
 setLanguage(savedLanguage);
+viewer.load(new URL('../Pen_trial_1.stl.gz', import.meta.url).href, '2027 Bob', true);
