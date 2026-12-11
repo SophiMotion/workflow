@@ -1,0 +1,100 @@
+{
+  "model": "retro",
+  "title": "Retro GT",
+  "units": "mm",
+  "exterior_only": true,
+  "mounting_features_included": false,
+  "external_mount_root_cleanup": {
+    "Rear_Module": {
+      "removed_excess_mm3": 4717.957077865328,
+      "remaining_excess_mm3": 0.0
+    },
+    "Middle_Module": {
+      "removed_excess_mm3": 0.0,
+      "remaining_excess_mm3": 0.0
+    },
+    "Front_Module": {
+      "removed_excess_mm3": 0.0,
+      "remaining_excess_mm3": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "Retro_Rear_Module",
+      "role": "shell",
+      "size_mm": [
+        129.0548680536149,
+        200.72492134969855,
+        98.55767810996495
+      ],
+      "step": "Retro_Rear_Module.step",
+      "stl": "Retro_Rear_Module.stl"
+    },
+    {
+      "name": "Retro_Middle_Module",
+      "role": "shell",
+      "size_mm": [
+        123.61976527144364,
+        195.74515051577032,
+        105.23656626432725
+      ],
+      "step": "Retro_Middle_Module.step",
+      "stl": "Retro_Middle_Module.stl"
+    },
+    {
+      "name": "Retro_Front_Module",
+      "role": "shell",
+      "size_mm": [
+        127.72449971378778,
+        200.9152280006753,
+        75.80945550427391
+      ],
+      "step": "Retro_Front_Module.step",
+      "stl": "Retro_Front_Module.stl"
+    },
+    {
+      "name": "Retro_Headlamp_Housing_L",
+      "role": "lamp_housing",
+      "size_mm": [
+        42.52249957787413,
+        28.770083789587275,
+        36.379414325576974
+      ],
+      "step": "Retro_Headlamp_Housing_L.step",
+      "stl": "Retro_Headlamp_Housing_L.stl"
+    },
+    {
+      "name": "Retro_Headlamp_Lens_L",
+      "role": "lamp_lens",
+      "size_mm": [
+        12.454336149429878,
+        24.00000020000156,
+        30.02141144088683
+      ],
+      "step": "Retro_Headlamp_Lens_L.step",
+      "stl": "Retro_Headlamp_Lens_L.stl"
+    },
+    {
+      "name": "Retro_Headlamp_Housing_R",
+      "role": "lamp_housing",
+      "size_mm": [
+        42.65691908114485,
+        28.76170063766321,
+        36.51361381708546
+      ],
+      "step": "Retro_Headlamp_Housing_R.step",
+      "stl": "Retro_Headlamp_Housing_R.stl"
+    },
+    {
+      "name": "Retro_Headlamp_Lens_R",
+      "role": "lamp_lens",
+      "size_mm": [
+        12.454336149429906,
+        24.00000020000123,
+        30.02141144088673
+      ],
+      "step": "Retro_Headlamp_Lens_R.step",
+      "stl": "Retro_Headlamp_Lens_R.stl"
+    }
+  ]
+}

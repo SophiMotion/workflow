@@ -1,0 +1,137 @@
+{
+  "title": "Cybertruck",
+  "parts": [
+    {
+      "name": "Cybertruck_Body_Front",
+      "role": "shell",
+      "size_mm": [
+        194.8500002000104,
+        206.0000002000009,
+        126.00000019999999
+      ],
+      "step": "STEP/Cybertruck_Body_Front.step",
+      "stl": "STL/Cybertruck_Body_Front.stl"
+    },
+    {
+      "name": "Cybertruck_Body_Rear",
+      "role": "shell",
+      "size_mm": [
+        194.85000020000072,
+        206.00000020000027,
+        115.04134635384568
+      ],
+      "step": "STEP/Cybertruck_Body_Rear.step",
+      "stl": "STL/Cybertruck_Body_Rear.stl"
+    },
+    {
+      "name": "Cybertruck_Front_Bumper",
+      "role": "insert",
+      "size_mm": [
+        25.50000020003887,
+        190.0963857421686,
+        40.00000020000002
+      ],
+      "step": "STEP/Cybertruck_Front_Bumper.step",
+      "stl": "STL/Cybertruck_Front_Bumper.stl"
+    },
+    {
+      "name": "Cybertruck_Front_Light_Bar",
+      "role": "insert",
+      "size_mm": [
+        22.46538461543099,
+        180.00000000001205,
+        3.0
+      ],
+      "step": "STEP/Cybertruck_Front_Light_Bar.step",
+      "stl": "STL/Cybertruck_Front_Light_Bar.stl"
+    },
+    {
+      "name": "Cybertruck_Front_Light_Retainer",
+      "role": "insert",
+      "size_mm": [
+        18.500000200045747,
+        170.54705905126445,
+        11.00000020000082
+      ],
+      "step": "STEP/Cybertruck_Front_Light_Retainer.step",
+      "stl": "STL/Cybertruck_Front_Light_Retainer.stl"
+    },
+    {
+      "name": "Cybertruck_Front_Lower_Lamp_L",
+      "role": "insert",
+      "size_mm": [
+        23.47395251761,
+        41.00000000000415,
+        12.20000000000001
+      ],
+      "step": "STEP/Cybertruck_Front_Lower_Lamp_L.step",
+      "stl": "STL/Cybertruck_Front_Lower_Lamp_L.stl"
+    },
+    {
+      "name": "Cybertruck_Front_Lower_Lamp_R",
+      "role": "insert",
+      "size_mm": [
+        23.473952517652776,
+        41.0,
+        12.20000000000001
+      ],
+      "step": "STEP/Cybertruck_Front_Lower_Lamp_R.step",
+      "stl": "STL/Cybertruck_Front_Lower_Lamp_R.stl"
+    },
+    {
+      "name": "Cybertruck_Rear_Bumper",
+      "role": "insert",
+      "size_mm": [
+        47.6000002001,
+        197.65647078823466,
+        32.00000020006618
+      ],
+      "step": "STEP/Cybertruck_Rear_Bumper.step",
+      "stl": "STL/Cybertruck_Rear_Bumper.stl"
+    },
+    {
+      "name": "Cybertruck_Rear_Light_Bar",
+      "role": "insert",
+      "size_mm": [
+        12.0811767558003,
+        160.0000002000002,
+        11.000000200014888
+      ],
+      "step": "STEP/Cybertruck_Rear_Light_Bar.step",
+      "stl": "STL/Cybertruck_Rear_Light_Bar.stl"
+    },
+    {
+      "name": "Cybertruck_Side_Window_L",
+      "role": "insert",
+      "size_mm": [
+        135.87556691466636,
+        28.828534908883285,
+        48.58923957082145
+      ],
+      "step": "STEP/Cybertruck_Side_Window_L.step",
+      "stl": "STL/Cybertruck_Side_Window_L.stl"
+    },
+    {
+      "name": "Cybertruck_Side_Window_R",
+      "role": "insert",
+      "size_mm": [
+        135.87556691312062,
+        28.828534908813012,
+        48.58923957084065
+      ],
+      "step": "STEP/Cybertruck_Side_Window_R.step",
+      "stl": "STL/Cybertruck_Side_Window_R.stl"
+    },
+    {
+      "name": "Cybertruck_Windscreen",
+      "role": "insert",
+      "size_mm": [
+        57.388162198965595,
+        135.12100000000004,
+        33.467008599069004
+      ],
+      "step": "STEP/Cybertruck_Windscreen.step",
+      "stl": "STL/Cybertruck_Windscreen.stl"
+    }
+  ]
+}

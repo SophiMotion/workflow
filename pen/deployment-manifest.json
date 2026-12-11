@@ -1,0 +1,33 @@
+{
+  "source": "https://github.com/SophiMotion/pen",
+  "commit": "b569126a2c801797bc2babd89e1b18270898bb1e",
+  "files": {
+    "index.html": "677cabb4ec2133be22b9b5a1dadee0d8847e052fb64c2da0e4966f880472bb30",
+    "Pen_engraved_insert_2027_Bob.step": "7491f552f5e7c4b755b47145dbd7aa9d63d2daa317f2971a0cbfbfbc08ad9e00",
+    "README.md": "5404900675a46e08e93491c80927841ebaa407fc51c2c37b384ef3727ca46652",
+    ".nojekyll": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "Thread male.step": "ec9dfbec17f496e602b1d22133d1e870f9f755342a7e381a89c06044fe58c792",
+    "pen cap .step": "25a86075d5517267d73cd191dfe2aeb5ebfe235f96ad239a9f97a9e003a579cc",
+    "Pen_trial_1.stl.gz": "be209efb403488ee2978329c725bc2a2fb2041adff724bfa14c0ff3f13357c6c",
+    "Thread female .step": "9034beac8f9925add6af66d3a54c56d06b0baa76bfbeb41205bf7f86779e4b25",
+    "pen-customizer/file-names.mjs": "a1f4a68c9609654f0909ee5a67a80bd142a9fd20d62f4335fe4f91fa0c17ec9e",
+    "pen-customizer/engrave-mesh.py": "db6e42fed9e66e609041b489d9f94c27da2c0fbda93f6e13c3d01b5ce9225382",
+    "pen-customizer/browser-engraver.mjs": "de96701c1a4fce18d4f55135b11d89a05ddadc16bf83351436d10c531eaaa2bc",
+    "pen-customizer/profabx.png": "d1fc5ed08ec2aa6732e05e5a7ce2b7ec931641240e8d76e3b298e0328cbb9898",
+    "pen-customizer/README.md": "f6fbbc7bc99a1c594b3bd64978f449363cd085d06ae154297eecfe3108b42956",
+    "pen-customizer/pen-mesh.mjs": "7747f7e9e0298349978908434b83f4fe1799687e218a8fc644bc0fcdbcabbb1b",
+    "pen-customizer/style.css": "9445912dc37b7609170e57dcb3130da3e9bcbf682086fc42017947f1f3f95b80",
+    "pen-customizer/server.mjs": "e8cbdcf1210dda6258646646ec6f503096295d944dbc4ecef93df17ed5c28d95",
+    "pen-customizer/blank-insert.json": "4a68188ed950087dec34d1c50bd439b7e35144c769419881e668fd9090424fad",
+    "pen-customizer/stl-layout.mjs": "8674bb81e6cc0b2012cc74c87c951da897783f2863b49bcf4056d131510807d9",
+    "pen-customizer/locales.mjs": "c6fa8ed24baa3874c19faa4aba6c913967fb262d90adfb53341a609a05d2994a",
+    "pen-customizer/app.js": "a80adc34ed8f77c00678238eee549649675fa4f69af00fe21e57c8c2990e1fcc",
+    "pen-customizer/vendor/opentype/LICENSE": "a5b87c9bc191e7f9c06b07bd7cbbed3ed846dfdb50e859484b2c245aa1ab2e61",
+    "pen-customizer/vendor/opentype/dist/opentype.module.js": "8d79d17388114a29d74681dfaed84068b1d7d9b4e39a9544fb6406d25579ad8f",
+    "pen-customizer/vendor/noto/NotoSansCJKsc-Regular.otf": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+    "pen-customizer/vendor/noto/LICENSE": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "pen-customizer/vendor/manifold/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "pen-customizer/vendor/manifold/manifold.js": "ca3c8a88df63bb3083013d1eb7f700bf23216594f6e98a2566e34f55d7341ce8",
+    "pen-customizer/vendor/manifold/manifold.wasm": "b172438703ef72dea983481a9a0328d43a9f09e224f6ab093e7bbc99f4372314"
+  }
+}

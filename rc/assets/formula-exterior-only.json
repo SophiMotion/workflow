@@ -1,0 +1,56 @@
+{
+  "model": "formula",
+  "title": "Formula",
+  "units": "mm",
+  "exterior_only": true,
+  "mounting_features_included": false,
+  "external_mount_root_cleanup": {
+    "Rear_Module": {
+      "removed_excess_mm3": 0.0,
+      "remaining_excess_mm3": 0.0
+    },
+    "Middle_Module": {
+      "removed_excess_mm3": 0.0,
+      "remaining_excess_mm3": 0.0
+    },
+    "Front_Module": {
+      "removed_excess_mm3": 0.0,
+      "remaining_excess_mm3": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "Formula_Rear_Module",
+      "role": "shell",
+      "size_mm": [
+        107.87903524573011,
+        194.50000020000027,
+        109.52903524573007
+      ],
+      "step": "Formula_Rear_Module.step",
+      "stl": "Formula_Rear_Module.stl"
+    },
+    {
+      "name": "Formula_Middle_Module",
+      "role": "shell",
+      "size_mm": [
+        130.02211215098788,
+        139.00000020000033,
+        92.51378526387023
+      ],
+      "step": "Formula_Middle_Module.step",
+      "stl": "Formula_Middle_Module.stl"
+    },
+    {
+      "name": "Formula_Front_Module",
+      "role": "shell",
+      "size_mm": [
+        144.51948910759043,
+        198.50000020000152,
+        71.43968528777671
+      ],
+      "step": "Formula_Front_Module.step",
+      "stl": "Formula_Front_Module.stl"
+    }
+  ]
+}

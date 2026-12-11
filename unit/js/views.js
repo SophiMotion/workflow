@@ -166,9 +166,9 @@
     const engineeringOnly = window.PFX_CONFIG?.workflowScope === 'engineering';
     const categories = [
       { id: 'learning', title: '教育课程', modules: ['fab'] },
-      { id: 'robotics', title: '机器人设计', modules: ['sophirobot', 'tanyuan', 'ae', 'sophicarv2'] },
+      { id: 'robotics', title: '机器人设计', modules: ['karting', 'rc', 'sophirobot', 'tanyuan', 'ae', 'sophicarv2'] },
       { id: 'simulation', title: '仿真验证', modules: ['hil', 'sophikart', 'cfd', 'traffic-scene-lab'] },
-      { id: 'manufacturing', title: '工程制造', modules: ['pcb', 'airless-tire', 'sophicar-formate', 'stlquote', 'weld', 'mooncake'] },
+      { id: 'manufacturing', title: '工程制造', modules: ['pen', 'pcb', 'airless-tire', 'sophicar-formate', 'stlquote', 'weld', 'mooncake'] },
       { id: 'creative', title: '创作体验', modules: ['ducko', 'santi', 'drone-formation'] }
     ];
     const categoryFor = id => categories.find(category => category.modules.includes(id))?.id || '';
@@ -195,7 +195,7 @@
         <h1>SophiStudio 工作流</h1>
         <p>${engineeringOnly ? '' : '从知识沉淀、工程研发、工程加工到内容体验，'}统一管理 SophiMotion 及相关项目的本地工具链。</p>
       </div>
-      <div class="workflow-count">${engineeringOnly ? `<strong>${moduleCount}</strong><span>/ ${moduleCount} 模块可用</span>` : '<strong>27</strong><span>/ 30 模块可用</span>'}</div>
+      <div class="workflow-count">${engineeringOnly ? `<strong>${moduleCount}</strong><span>/ ${moduleCount} 模块可用</span>` : '<strong>30</strong><span>/ 33 模块可用</span>'}</div>
     </section>
 
     ${engineeringOnly ? `
@@ -256,6 +256,9 @@ ${engineeringOnly ? `
       </header>
       <div class="workflow-rail engineering-rail">
     `}
+        ${projectCard("pen", "Pen 个性化刻字笔", "自定义刻字，浏览器内生成笔身 STL，支持空白笔身与多语言界面。", "pen/", "design_services", "在线设计")}
+        ${projectCard("karting", "Karting 卡丁车外观配置", "调整车身尺寸、挡泥板与配色，查看转向、悬架和装配间隙。", "karting/", "design_services", "在线设计")}
+        ${projectCard("rc", "SophiRC 遥控车设计", "六款遥控车三维预览、尺寸设计实验室及车壳与底盘 CAD 下载。", "rc/", "design_services", "在线设计")}
         ${projectCard("fab", "Fab 科技学习", "校园问题驱动的科学探究，连接 20 周课程、数字制造、历届作品与建模竞赛。", "fab/", "school", "课程与项目实践")}
         ${projectCard("skatechassis", "SkateChassis 机器人工作台", "参数设计、BOM 核价、报价、协作 PRD 与 ROS / Fusion 工程导出。", "http://127.0.0.1:4173/", "smart_toy", "点击自动启动本机服务")}
         ${projectCard("sophirobot", "SophiRobot V2 三维机器人工作台", "机器人参数与外观配置、关节动作预览、BOM 报价及 STEP 模型导出。", "https://sophimotion.github.io/sophirobotv2/", "precision_manufacturing", "在线工作台")}

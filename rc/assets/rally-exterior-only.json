@@ -1,0 +1,223 @@
+{
+  "model": "rally",
+  "title": "Rally",
+  "units": "mm",
+  "exterior_only": true,
+  "mounting_features_included": false,
+  "external_mount_root_cleanup": {
+    "Rear_Module": {
+      "removed_excess_mm3": 0.0,
+      "remaining_excess_mm3": 0.0
+    },
+    "Middle_Module": {
+      "removed_excess_mm3": 0.0,
+      "remaining_excess_mm3": 0.0
+    },
+    "Front_Module": {
+      "removed_excess_mm3": 0.0,
+      "remaining_excess_mm3": 0.0
+    }
+  },
+  "parts": [
+    {
+      "name": "Rally_Auxiliary_Lens_1",
+      "size_mm": [
+        3.0,
+        16.998098373413086,
+        16.996192932128906
+      ],
+      "step": "Rally_Auxiliary_Lens_1.step",
+      "stl": "Rally_Auxiliary_Lens_1.stl"
+    },
+    {
+      "name": "Rally_Auxiliary_Lens_2",
+      "size_mm": [
+        3.0,
+        16.99809718132019,
+        16.996192932128906
+      ],
+      "step": "Rally_Auxiliary_Lens_2.step",
+      "stl": "Rally_Auxiliary_Lens_2.stl"
+    },
+    {
+      "name": "Rally_Auxiliary_Lens_3",
+      "size_mm": [
+        3.0,
+        16.99809718132019,
+        16.996192932128906
+      ],
+      "step": "Rally_Auxiliary_Lens_3.step",
+      "stl": "Rally_Auxiliary_Lens_3.stl"
+    },
+    {
+      "name": "Rally_Auxiliary_Lens_4",
+      "size_mm": [
+        3.0,
+        16.998098373413086,
+        16.996192932128906
+      ],
+      "step": "Rally_Auxiliary_Lens_4.step",
+      "stl": "Rally_Auxiliary_Lens_4.stl"
+    },
+    {
+      "name": "Rally_Auxiliary_Pod",
+      "size_mm": [
+        21.0,
+        88.99781036376953,
+        27.5
+      ],
+      "step": "Rally_Auxiliary_Pod.step",
+      "stl": "Rally_Auxiliary_Pod.stl"
+    },
+    {
+      "name": "Rally_Body_Front",
+      "size_mm": [
+        184.3476959168911,
+        210.11639404296875,
+        128.56251001358032
+      ],
+      "step": "Rally_Body_Front.step",
+      "stl": "Rally_Body_Front.stl"
+    },
+    {
+      "name": "Rally_Body_Rear",
+      "size_mm": [
+        191.84999999403954,
+        211.5868377685547,
+        128.45450687408447
+      ],
+      "step": "Rally_Body_Rear.step",
+      "stl": "Rally_Body_Rear.stl"
+    },
+    {
+      "name": "Rally_Grille",
+      "size_mm": [
+        11.942672729492188,
+        126.0,
+        27.5
+      ],
+      "step": "Rally_Grille.step",
+      "stl": "Rally_Grille.stl"
+    },
+    {
+      "name": "Rally_Lamp-55",
+      "size_mm": [
+        30.654129028320312,
+        44.165611267089844,
+        22.227664947509766
+      ],
+      "step": "Rally_Lamp-55.step",
+      "stl": "Rally_Lamp-55.stl"
+    },
+    {
+      "name": "Rally_Lamp55",
+      "size_mm": [
+        30.654129028320312,
+        44.165611267089844,
+        22.227664947509766
+      ],
+      "step": "Rally_Lamp55.step",
+      "stl": "Rally_Lamp55.stl"
+    },
+    {
+      "name": "Rally_LampLens-55",
+      "size_mm": [
+        15.5618896484375,
+        32.009765625,
+        12.441631317138672
+      ],
+      "step": "Rally_LampLens-55.step",
+      "stl": "Rally_LampLens-55.stl"
+    },
+    {
+      "name": "Rally_LampLens55",
+      "size_mm": [
+        15.5618896484375,
+        32.009765625,
+        12.441631317138672
+      ],
+      "step": "Rally_LampLens55.step",
+      "stl": "Rally_LampLens55.stl"
+    },
+    {
+      "name": "Rally_Pod_Nut_Retainer_-25",
+      "size_mm": [
+        9.197944641113281,
+        9.198970794677734,
+        2.3000030517578125
+      ],
+      "step": "Rally_Pod_Nut_Retainer_-25.step",
+      "stl": "Rally_Pod_Nut_Retainer_-25.stl"
+    },
+    {
+      "name": "Rally_Pod_Nut_Retainer_25",
+      "size_mm": [
+        9.197944641113281,
+        9.198970794677734,
+        2.3000030517578125
+      ],
+      "step": "Rally_Pod_Nut_Retainer_25.step",
+      "stl": "Rally_Pod_Nut_Retainer_25.stl"
+    },
+    {
+      "name": "Rally_RearGlass",
+      "size_mm": [
+        25.687175750732422,
+        97.44000244140625,
+        30.508346557617188
+      ],
+      "step": "Rally_RearGlass.step",
+      "stl": "Rally_RearGlass.stl"
+    },
+    {
+      "name": "Rally_SideL",
+      "size_mm": [
+        107.52521133422852,
+        12.75973892211914,
+        31.360000610351562
+      ],
+      "step": "Rally_SideL.step",
+      "stl": "Rally_SideL.stl"
+    },
+    {
+      "name": "Rally_SideR",
+      "size_mm": [
+        107.52521133422852,
+        12.759536743164062,
+        31.360000610351562
+      ],
+      "step": "Rally_SideR.step",
+      "stl": "Rally_SideR.stl"
+    },
+    {
+      "name": "Rally_Taillight-53",
+      "size_mm": [
+        7.5,
+        39.0,
+        21.0
+      ],
+      "step": "Rally_Taillight-53.step",
+      "stl": "Rally_Taillight-53.stl"
+    },
+    {
+      "name": "Rally_Taillight53",
+      "size_mm": [
+        7.5,
+        39.0,
+        21.0
+      ],
+      "step": "Rally_Taillight53.step",
+      "stl": "Rally_Taillight53.stl"
+    },
+    {
+      "name": "Rally_Windscreen",
+      "size_mm": [
+        36.35980224609375,
+        107.52000045776367,
+        35.23919677734375
+      ],
+      "step": "Rally_Windscreen.step",
+      "stl": "Rally_Windscreen.stl"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": "https://github.com/SophiMotion/karting",
+  "commit": "b41a062fdf5fb8906be517ae93c3b73a78304bec",
+  "files": {
+    "index.html": "5af9b5dc10c16a63499f35014ad76e38501d1a8a7a48ca0f3e6a3a409112cb54",
+    "studio.css": "22e75947d232265dd776172b584e080f34e4fe2965aad03e55595addbac4f384",
+    "slalom.html": "6da5a6a869ad0dc2ae304f8ff166829eb217680f0007f38771313b1cbd5df2ff",
+    "README.md": "d86df7e469a75eb45d4b308251ff33d6b264ce0d19c2df0df941221cd53410d1",
+    "slalom.js": "274a61082f38e88fa62b0263bbac3bdbb6d4b2bde9b8007630249bc13b892684",
+    "drive.js": "6979ff45d200a77e63eb1c90a1261a9d1800d5e04675d146c1d288321378dab2",
+    "experiments.js": "c2f94607b9bb04d1f96d4c9b7a24310fef849d50980fd9ec5d05a7ec1b3630d9",
+    "viewer/index.html": "dc81b464b4d6a523880013d76176a118d6a6e4798f7574213ef5728eb3f774ab",
+    "viewer/three.min.js": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+    "viewer/OrbitControls.js": "02bb4ade710f3e607329e37a21f098bc3ac70eb6e33daf8a65e79f4db785e7b2",
+    "viewer/sophikart/index.html": "d973166efe56bc5681a9ce8b723754db03890ad7dd97b5bedefc1231c89d9272",
+    "viewer/sophikart/studio.css": "22e75947d232265dd776172b584e080f34e4fe2965aad03e55595addbac4f384",
+    "viewer/sophikart/drive.js": "6979ff45d200a77e63eb1c90a1261a9d1800d5e04675d146c1d288321378dab2",
+    "viewer/sophikart/experiments.js": "c2f94607b9bb04d1f96d4c9b7a24310fef849d50980fd9ec5d05a7ec1b3630d9",
+    "viewer/sophikart/parts/wheel.webp": "40d946ea745ab996732c589445842addba9c11653beacf12ba81270153d69872",
+    "viewer/sophikart/parts/arm.webp": "50ca475ffa174c7809847a05e7a39418346f4e515f93686c78bbebea88e20722",
+    "viewer/sophikart/parts/body.webp": "a8333f6188529545259e0c009ffab0ae467997bfab7c32626eb954c4c1dd38c1",
+    "viewer/sophikart/parts/frame.webp": "a185226db63354746af732cd660c476623c263ee12e70d90ef30319db5476856",
+    "viewer/sophikart/parts/damper.webp": "598f98a781d9d7d05127baad30cd2aa4327e7d5678e9861f5256098e05cc79ee",
+    "viewer/sophikart/parts/geometry.js": "4873bc2fc21ed67f056ab68b98e3637d07e11d6106d6296f4f3a39424b5273e4",
+    "parts/wheel.webp": "40d946ea745ab996732c589445842addba9c11653beacf12ba81270153d69872",
+    "parts/arm.webp": "50ca475ffa174c7809847a05e7a39418346f4e515f93686c78bbebea88e20722",
+    "parts/body.webp": "a8333f6188529545259e0c009ffab0ae467997bfab7c32626eb954c4c1dd38c1",
+    "parts/frame.webp": "a185226db63354746af732cd660c476623c263ee12e70d90ef30319db5476856",
+    "parts/damper.webp": "598f98a781d9d7d05127baad30cd2aa4327e7d5678e9861f5256098e05cc79ee",
+    "parts/geometry.js": "4873bc2fc21ed67f056ab68b98e3637d07e11d6106d6296f4f3a39424b5273e4"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "model": "track",
+  "title": "Track",
+  "units": "mm",
+  "exterior_only": true,
+  "mounting_features_included": false,
+  "external_mount_root_cleanup": {},
+  "parts": [
+    {
+      "name": "Track_Rear_Module",
+      "role": "shell",
+      "size_mm": [
+        187.0446988059259,
+        201.02368370031573,
+        110.00011443133214
+      ],
+      "step": "Track_Rear_Module.step",
+      "stl": "Track_Rear_Module.stl"
+    },
+    {
+      "name": "Track_Front_Module",
+      "role": "shell",
+      "size_mm": [
+        185.86166451668328,
+        198.77828175327988,
+        100.13267643482818
+      ],
+      "step": "Track_Front_Module.step",
+      "stl": "Track_Front_Module.stl"
+    },
+    {
+      "name": "Track_Headlamp_Housing_L",
+      "role": "lamp_housing",
+      "size_mm": [
+        36.12678754156494,
+        48.22860226358496,
+        25.29019286870556
+      ],
+      "step": "Track_Headlamp_Housing_L.step",
+      "stl": "Track_Headlamp_Housing_L.stl"
+    },
+    {
+      "name": "Track_Headlamp_Lens_L",
+      "role": "lamp_lens",
+      "size_mm": [
+        23.963889572462108,
+        30.50357563167111,
+        17.82272783177723
+      ],
+      "step": "Track_Headlamp_Lens_L.step",
+      "stl": "Track_Headlamp_Lens_L.stl"
+    },
+    {
+      "name": "Track_Headlamp_Housing_R",
+      "role": "lamp_housing",
+      "size_mm": [
+        36.02199644501334,
+        48.12381116703336,
+        25.24213252159359
+      ],
+      "step": "Track_Headlamp_Housing_R.step",
+      "stl": "Track_Headlamp_Housing_R.stl"
+    },
+    {
+      "name": "Track_Headlamp_Lens_R",
+      "role": "lamp_lens",
+      "size_mm": [
+        23.963889572010913,
+        30.50357563122092,
+        17.822727828687164
+      ],
+      "step": "Track_Headlamp_Lens_R.step",
+      "stl": "Track_Headlamp_Lens_R.stl"
+    },
+    {
+      "name": "Track_Side_Window_L_Insert",
+      "role": "window_insert",
+      "size_mm": [
+        82.74428484594064,
+        33.35168725622904,
+        22.70989427843037
+      ],
+      "step": "Track_Side_Window_L_Insert.step",
+      "stl": "Track_Side_Window_L_Insert.stl"
+    },
+    {
+      "name": "Track_Side_Window_R_Insert",
+      "role": "window_insert",
+      "size_mm": [
+        82.7442848459412,
+        33.35168725622816,
+        22.73453927703963
+      ],
+      "step": "Track_Side_Window_R_Insert.step",
+      "stl": "Track_Side_Window_R_Insert.stl"
+    },
+    {
+      "name": "Track_Windscreen_Front_Insert",
+      "role": "window_insert",
+      "size_mm": [
+        25.997258690341546,
+        85.31589631414954,
+        28.50006534389125
+      ],
+      "step": "Track_Windscreen_Front_Insert.step",
+      "stl": "Track_Windscreen_Front_Insert.stl"
+    },
+    {
+      "name": "Track_Rear_Window_Rear_Insert",
+      "role": "window_insert",
+      "size_mm": [
+        23.1495718065449,
+        83.31031439958383,
+        24.227332917331204
+      ],
+      "step": "Track_Rear_Window_Rear_Insert.step",
+      "stl": "Track_Rear_Window_Rear_Insert.stl"
+    },
+    {
+      "name": "Track_Rear_Light_L_Insert",
+      "role": "rear_light_insert",
+      "size_mm": [
+        16.695499262092085,
+        35.301413153135606,
+        14.298871560494128
+      ],
+      "step": "Track_Rear_Light_L_Insert.step",
+      "stl": "Track_Rear_Light_L_Insert.stl"
+    },
+    {
+      "name": "Track_Rear_Light_R_Insert",
+      "role": "rear_light_insert",
+      "size_mm": [
+        16.667801845181913,
+        35.28842524799073,
+        14.338599638456579
+      ],
+      "step": "Track_Rear_Light_R_Insert.step",
+      "stl": "Track_Rear_Light_R_Insert.stl"
+    }
+  ]
+}

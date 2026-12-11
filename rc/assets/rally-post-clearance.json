@@ -1,0 +1,34 @@
+[
+  {
+    "post": "MEV_Bumper_Holder_FRAME_READY:1",
+    "center_mm": [
+      159.0,
+      32.74986172200001
+    ],
+    "bore_diameter_mm": 8.0
+  },
+  {
+    "post": "MEV_Bumper_Holder_FRAME_READY:2",
+    "center_mm": [
+      159.0000000000001,
+      -32.750046092600044
+    ],
+    "bore_diameter_mm": 8.0
+  },
+  {
+    "post": "MEV_Bumper_Holder_FRAME_READY:3",
+    "center_mm": [
+      -159.00045433840012,
+      32.74986172200002
+    ],
+    "bore_diameter_mm": 8.0
+  },
+  {
+    "post": "MEV_Bumper_Holder_FRAME_READY:4",
+    "center_mm": [
+      -159.00045433840003,
+      -32.75004609259995
+    ],
+    "bore_diameter_mm": 8.0
+  }
+]

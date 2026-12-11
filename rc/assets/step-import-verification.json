@@ -1,0 +1,47 @@
+{
+  "audited_step_entries": 417,
+  "assemblies": {
+    "original": {
+      "assembly_components": 143,
+      "solids": 163,
+      "direct_import_matches_assembly": true,
+      "original_geometry_and_placements_unchanged": true,
+      "removed_unused_entities": 742
+    },
+    "track": {
+      "assembly_components": 139,
+      "solids": 159,
+      "direct_import_matches_assembly": true,
+      "original_geometry_and_placements_unchanged": true,
+      "removed_unused_entities": 409940
+    },
+    "formula": {
+      "assembly_components": 130,
+      "solids": 150,
+      "direct_import_matches_assembly": true,
+      "original_geometry_and_placements_unchanged": true,
+      "removed_unused_entities": 409931
+    },
+    "rally": {
+      "assembly_components": 147,
+      "solids": 167,
+      "direct_import_matches_assembly": true,
+      "original_geometry_and_placements_unchanged": true,
+      "removed_unused_entities": 409948
+    },
+    "retro": {
+      "assembly_components": 134,
+      "solids": 154,
+      "direct_import_matches_assembly": true,
+      "original_geometry_and_placements_unchanged": true,
+      "removed_unused_entities": 409935
+    },
+    "cybertruck": {
+      "assembly_components": 139,
+      "solids": 159,
+      "direct_import_matches_assembly": true,
+      "original_geometry_and_placements_unchanged": true,
+      "removed_unused_entities": 409940
+    }
+  }
+}

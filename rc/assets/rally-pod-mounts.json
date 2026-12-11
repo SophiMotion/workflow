@@ -1,0 +1,28 @@
+[
+  {
+    "center_mm": [
+      126,
+      -25
+    ],
+    "shell_hole_mm": 3.4,
+    "nut_pocket_AF_mm": 5.8,
+    "nut_pocket_height_mm": 2.8,
+    "locating_boss_mm": 11.6,
+    "locating_recess_mm": 12.2,
+    "screw": "M3 x 16 with 0.5 mm washer; confirm hardware fit",
+    "nut": "M3 hex nut, nominal 5.5 mm AF x 2.4 mm thick"
+  },
+  {
+    "center_mm": [
+      126,
+      25
+    ],
+    "shell_hole_mm": 3.4,
+    "nut_pocket_AF_mm": 5.8,
+    "nut_pocket_height_mm": 2.8,
+    "locating_boss_mm": 11.6,
+    "locating_recess_mm": 12.2,
+    "screw": "M3 x 16 with 0.5 mm washer; confirm hardware fit",
+    "nut": "M3 hex nut, nominal 5.5 mm AF x 2.4 mm thick"
+  }
+]

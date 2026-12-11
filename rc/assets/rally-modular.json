@@ -1,0 +1,1293 @@
+{
+  "model": "rally",
+  "title": "Rally",
+  "revision": "M3 PLA fit-test prototype",
+  "units": "mm",
+  "parts": [
+    {
+      "name": "Rally_Rear_Module",
+      "role": "shell",
+      "bounds": [
+        -186.00000010000008,
+        -100.56385395764919,
+        0.7499999000000201,
+        -57.998601309576785,
+        100.56385395764714,
+        106.54917372928118
+      ],
+      "size_mm": [
+        128.0013987904233,
+        201.12770791529633,
+        105.79917382928116
+      ],
+      "volume_mm3": 116561.97724747406,
+      "solid_count": 1,
+      "stl": "Rally_Rear_Module.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Middle_Module",
+      "role": "shell",
+      "bounds": [
+        -60.20794643946545,
+        -100.00000010007619,
+        3.9999998999237882,
+        62.001398690423215,
+        100.00000010007619,
+        111.40000009999997
+      ],
+      "size_mm": [
+        122.20934512988867,
+        200.00000020015239,
+        107.40000020007618
+      ],
+      "volume_mm3": 103565.89466209793,
+      "solid_count": 1,
+      "stl": "Rally_Middle_Module.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Front_Module",
+      "role": "shell",
+      "bounds": [
+        59.759845941059986,
+        -100.55255340120817,
+        0.9999998999999802,
+        190.0047553074389,
+        100.55255340120819,
+        73.00000010008401
+      ],
+      "size_mm": [
+        130.24490936637892,
+        201.10510680241634,
+        72.00000020008403
+      ],
+      "volume_mm3": 87523.65446643392,
+      "solid_count": 1,
+      "stl": "Rally_Front_Module.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Clamp_1_Outer",
+      "role": "clamp",
+      "bounds": [
+        159.29789572819655,
+        -46.75000010000003,
+        24.997895728196546,
+        171.00000010000002,
+        -18.74999989999997,
+        35.002104271803454
+      ],
+      "size_mm": [
+        11.702104371803472,
+        28.00000020000006,
+        10.004208543606907
+      ],
+      "volume_mm3": 2683.9516711827837,
+      "solid_count": 1,
+      "stl": "Rally_Clamp_1_Outer.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Clamp_1_Inner",
+      "role": "clamp",
+      "bounds": [
+        146.99881109814027,
+        -46.75000010000003,
+        24.997895728196546,
+        158.70210427180345,
+        -18.74999989999997,
+        35.002104271803454
+      ],
+      "size_mm": [
+        11.703293173663184,
+        28.00000020000006,
+        10.004208543606907
+      ],
+      "volume_mm3": 2931.164055024115,
+      "solid_count": 1,
+      "stl": "Rally_Clamp_1_Inner.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Clamp_2_Outer",
+      "role": "clamp",
+      "bounds": [
+        159.29789572819655,
+        18.74999989999997,
+        24.997895728196546,
+        171.00000010000002,
+        46.75000010000003,
+        35.002104271803454
+      ],
+      "size_mm": [
+        11.702104371803472,
+        28.00000020000006,
+        10.004208543606907
+      ],
+      "volume_mm3": 2683.9516711827837,
+      "solid_count": 1,
+      "stl": "Rally_Clamp_2_Outer.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Clamp_2_Inner",
+      "role": "clamp",
+      "bounds": [
+        146.99881109814027,
+        18.74999989999997,
+        24.997895728196546,
+        158.70210427180345,
+        46.75000010000003,
+        35.002104271803454
+      ],
+      "size_mm": [
+        11.703293173663184,
+        28.00000020000006,
+        10.004208543606907
+      ],
+      "volume_mm3": 2931.164055024115,
+      "solid_count": 1,
+      "stl": "Rally_Clamp_2_Inner.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Clamp_3_Outer",
+      "role": "clamp",
+      "bounds": [
+        -171.00000010000002,
+        -46.75000010000003,
+        24.997895728196546,
+        -159.29789572819655,
+        -18.74999989999997,
+        35.002104271803454
+      ],
+      "size_mm": [
+        11.702104371803472,
+        28.00000020000006,
+        10.004208543606907
+      ],
+      "volume_mm3": 2683.951671182788,
+      "solid_count": 1,
+      "stl": "Rally_Clamp_3_Outer.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Clamp_3_Inner",
+      "role": "clamp",
+      "bounds": [
+        -158.70210427180345,
+        -46.75000010000003,
+        24.997895728196546,
+        -146.99881109814027,
+        -18.74999989999997,
+        35.002104271803454
+      ],
+      "size_mm": [
+        11.703293173663184,
+        28.00000020000006,
+        10.004208543606907
+      ],
+      "volume_mm3": 2931.1640550241154,
+      "solid_count": 1,
+      "stl": "Rally_Clamp_3_Inner.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Clamp_4_Outer",
+      "role": "clamp",
+      "bounds": [
+        -171.00000010000002,
+        18.74999989999997,
+        24.997895728196546,
+        -159.29789572819655,
+        46.75000010000003,
+        35.002104271803454
+      ],
+      "size_mm": [
+        11.702104371803472,
+        28.00000020000006,
+        10.004208543606907
+      ],
+      "volume_mm3": 2683.9516711827873,
+      "solid_count": 1,
+      "stl": "Rally_Clamp_4_Outer.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Clamp_4_Inner",
+      "role": "clamp",
+      "bounds": [
+        -158.70210427180345,
+        18.74999989999997,
+        24.997895728196546,
+        -146.99881109814027,
+        46.75000010000003,
+        35.002104271803454
+      ],
+      "size_mm": [
+        11.703293173663184,
+        28.00000020000006,
+        10.004208543606907
+      ],
+      "volume_mm3": 2931.1640550241154,
+      "solid_count": 1,
+      "stl": "Rally_Clamp_4_Inner.stl",
+      "orientation": "As modeled, Z up; supports required. Reorient and slice before printing."
+    },
+    {
+      "name": "Rally_Headlamp_Housing_L",
+      "role": "lamp_housing",
+      "color_rgb": [
+        0.025,
+        0.03,
+        0.04
+      ],
+      "bounds": [
+        149.3,
+        48.7228339313603,
+        21.0,
+        181.00000010000016,
+        80.20000020000013,
+        57.70000019999998
+      ],
+      "size_mm": [
+        31.700000100000153,
+        31.477166268639834,
+        36.70000019999998
+      ],
+      "volume_mm3": 3982.4271096944053,
+      "solid_count": 1,
+      "stl": "Rally_Headlamp_Housing_L.stl",
+      "orientation": "As modeled, Z up. Arrange/drop to bed and choose supports in Bambu Studio."
+    },
+    {
+      "name": "Rally_Headlamp_Lens_L",
+      "role": "lamp_lens",
+      "color_rgb": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "bounds": [
+        166.05236384095497,
+        53.0,
+        23.0,
+        183.44763625904503,
+        77.0,
+        51.500000099999966
+      ],
+      "size_mm": [
+        17.39527241809006,
+        24.0,
+        28.500000099999966
+      ],
+      "volume_mm3": 1052.2598888601203,
+      "solid_count": 1,
+      "stl": "Rally_Headlamp_Lens_L.stl",
+      "orientation": "As modeled, Z up. Arrange/drop to bed and choose supports in Bambu Studio."
+    },
+    {
+      "name": "Rally_Headlamp_Keeper_L",
+      "role": "lamp_keeper",
+      "color_rgb": [
+        0.025,
+        0.03,
+        0.04
+      ],
+      "bounds": [
+        170.29999989704243,
+        53.0,
+        23.0,
+        173.30000010000083,
+        77.0,
+        31.00000010000073
+      ],
+      "size_mm": [
+        3.000000202958404,
+        24.0,
+        8.00000010000073
+      ],
+      "volume_mm3": 485.3914069342412,
+      "solid_count": 1,
+      "stl": "Rally_Headlamp_Keeper_L.stl",
+      "orientation": "As modeled, Z up. Arrange/drop to bed and choose supports in Bambu Studio."
+    },
+    {
+      "name": "Rally_Headlamp_Housing_R",
+      "role": "lamp_housing",
+      "color_rgb": [
+        0.025,
+        0.03,
+        0.04
+      ],
+      "bounds": [
+        149.3,
+        -80.20000020000009,
+        21.0,
+        181.00000010000014,
+        -48.72283393135985,
+        57.700000199999984
+      ],
+      "size_mm": [
+        31.700000100000125,
+        31.47716626864024,
+        36.700000199999984
+      ],
+      "volume_mm3": 3982.144938559957,
+      "solid_count": 1,
+      "stl": "Rally_Headlamp_Housing_R.stl",
+      "orientation": "As modeled, Z up. Arrange/drop to bed and choose supports in Bambu Studio."
+    },
+    {
+      "name": "Rally_Headlamp_Lens_R",
+      "role": "lamp_lens",
+      "color_rgb": [
+        0.92,
+        0.94,
+        0.94
+      ],
+      "bounds": [
+        166.052363840955,
+        -77.0,
+        23.0,
+        183.44763625904508,
+        -53.0,
+        51.500000099999966
+      ],
+      "size_mm": [
+        17.395272418090087,
+        24.0,
+        28.500000099999966
+      ],
+      "volume_mm3": 1052.2598986967666,
+      "solid_count": 1,
+      "stl": "Rally_Headlamp_Lens_R.stl",
+      "orientation": "As modeled, Z up. Arrange/drop to bed and choose supports in Bambu Studio."
+    },
+    {
+      "name": "Rally_Headlamp_Keeper_R",
+      "role": "lamp_keeper",
+      "color_rgb": [
+        0.025,
+        0.03,
+        0.04
+      ],
+      "bounds": [
+        170.29999989704243,
+        -77.0,
+        23.0,
+        173.3000001,
+        -53.0,
+        31.000000100000683
+      ],
+      "size_mm": [
+        3.0000002029575796,
+        24.0,
+        8.000000100000683
+      ],
+      "volume_mm3": 485.39140693421365,
+      "solid_count": 1,
+      "stl": "Rally_Headlamp_Keeper_R.stl",
+      "orientation": "As modeled, Z up. Arrange/drop to bed and choose supports in Bambu Studio."
+    }
+  ],
+  "joints": [
+    {
+      "id": "Seam_1_R",
+      "x": -60,
+      "y": -85,
+      "z": 61,
+      "screw": "M3 x 12",
+      "quantity": 1,
+      "stack_mm": 8.3,
+      "key_diameter_mm": 4,
+      "key_clearance_mm": 0.3
+    },
+    {
+      "id": "Seam_1_L",
+      "x": -60,
+      "y": 85,
+      "z": 61,
+      "screw": "M3 x 12",
+      "quantity": 1,
+      "stack_mm": 8.3,
+      "key_diameter_mm": 4,
+      "key_clearance_mm": 0.3
+    },
+    {
+      "id": "Seam_2_R",
+      "x": 60,
+      "y": -85,
+      "z": 61,
+      "screw": "M3 x 12",
+      "quantity": 1,
+      "stack_mm": 8.3,
+      "key_diameter_mm": 4,
+      "key_clearance_mm": 0.3
+    },
+    {
+      "id": "Seam_2_L",
+      "x": 60,
+      "y": 85,
+      "z": 61,
+      "screw": "M3 x 12",
+      "quantity": 1,
+      "stack_mm": 8.3,
+      "key_diameter_mm": 4,
+      "key_clearance_mm": 0.3
+    }
+  ],
+  "mounts": [
+    {
+      "id": "Post_1",
+      "post_center": [
+        159,
+        -32.75
+      ],
+      "post_diameter_mm": 6,
+      "bore_mm": 6.2,
+      "clamp_bottom_mm": 25,
+      "clamp_top_mm": 35,
+      "split_gap_mm": 0.6,
+      "service_axis": [
+        167.5,
+        -32.75
+      ],
+      "service_screw": "M3 x 16",
+      "clamp_screws": [
+        {
+          "x": 159,
+          "y": -42.75,
+          "z": 30.0,
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "screw": "M3 x 25"
+        },
+        {
+          "x": 159,
+          "y": -22.75,
+          "z": 30.0,
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "screw": "M3 x 25"
+        }
+      ],
+      "service_stack_mm": 14.3,
+      "root_gaps_mm": [
+        2.8818728008152745,
+        2.5630128467385522
+      ]
+    },
+    {
+      "id": "Post_2",
+      "post_center": [
+        159,
+        32.75
+      ],
+      "post_diameter_mm": 6,
+      "bore_mm": 6.2,
+      "clamp_bottom_mm": 25,
+      "clamp_top_mm": 35,
+      "split_gap_mm": 0.6,
+      "service_axis": [
+        167.5,
+        32.75
+      ],
+      "service_screw": "M3 x 16",
+      "clamp_screws": [
+        {
+          "x": 159,
+          "y": 22.75,
+          "z": 30.0,
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "screw": "M3 x 25"
+        },
+        {
+          "x": 159,
+          "y": 42.75,
+          "z": 30.0,
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "screw": "M3 x 25"
+        }
+      ],
+      "service_stack_mm": 14.3,
+      "root_gaps_mm": [
+        2.5630128467385522,
+        2.8818728008152745
+      ]
+    },
+    {
+      "id": "Post_3",
+      "post_center": [
+        -159,
+        -32.75
+      ],
+      "post_diameter_mm": 6,
+      "bore_mm": 6.2,
+      "clamp_bottom_mm": 25,
+      "clamp_top_mm": 35,
+      "split_gap_mm": 0.6,
+      "service_axis": [
+        -167.5,
+        -32.75
+      ],
+      "service_screw": "M3 x 16",
+      "clamp_screws": [
+        {
+          "x": -159,
+          "y": -42.75,
+          "z": 30.0,
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "screw": "M3 x 25"
+        },
+        {
+          "x": -159,
+          "y": -22.75,
+          "z": 30.0,
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "screw": "M3 x 25"
+        }
+      ],
+      "service_stack_mm": 14.3,
+      "root_gaps_mm": [
+        6.841234983478884,
+        8.482455497256819
+      ]
+    },
+    {
+      "id": "Post_4",
+      "post_center": [
+        -159,
+        32.75
+      ],
+      "post_diameter_mm": 6,
+      "bore_mm": 6.2,
+      "clamp_bottom_mm": 25,
+      "clamp_top_mm": 35,
+      "split_gap_mm": 0.6,
+      "service_axis": [
+        -167.5,
+        32.75
+      ],
+      "service_screw": "M3 x 16",
+      "clamp_screws": [
+        {
+          "x": -159,
+          "y": 22.75,
+          "z": 30.0,
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "screw": "M3 x 25"
+        },
+        {
+          "x": -159,
+          "y": 42.75,
+          "z": 30.0,
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "screw": "M3 x 25"
+        }
+      ],
+      "service_stack_mm": 14.3,
+      "root_gaps_mm": [
+        8.482455497256819,
+        6.841234983478886
+      ]
+    }
+  ],
+  "styling_connections": [],
+  "original_mechanics": 127,
+  "original_sha256": "c3ff3517f66d6abb792769fa3b30b640bd2032a2a3fd3426d618b79087772ee4",
+  "limits": [
+    "Print fit coupons before shells.",
+    "No physical load, steering, suspension or slicer validation yet.",
+    "Nominal existing cosmetic shell inset is 2.2 mm, not a minimum-wall guarantee."
+  ],
+  "seam_head_tool_relief_diameter_mm": 7.6,
+  "default_paint": {
+    "name": "Red",
+    "hex": "#EA4335",
+    "screen_color_only": true
+  },
+  "lamp_revision": {
+    "hardware": [
+      {
+        "axis": "X",
+        "center": [
+          147,
+          58,
+          27
+        ],
+        "screw": "M3 x 12",
+        "nut": "M3 hex, 5.8 mm AF pocket",
+        "washer": "M3",
+        "p": [
+          144.2,
+          58,
+          27
+        ],
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "length": 12,
+        "nut_start": [
+          150.7,
+          58,
+          27
+        ]
+      },
+      {
+        "axis": "X",
+        "center": [
+          147,
+          72,
+          27
+        ],
+        "screw": "M3 x 12",
+        "nut": "M3 hex, 5.8 mm AF pocket",
+        "washer": "M3",
+        "p": [
+          144.2,
+          72,
+          27
+        ],
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "length": 12,
+        "nut_start": [
+          150.7,
+          72,
+          27
+        ]
+      },
+      {
+        "axis": "-X",
+        "center": [
+          171.8,
+          58,
+          27
+        ],
+        "screw": "M3 x 12",
+        "nut": "M3 hex, 5.8 mm AF pocket",
+        "washer": "M3",
+        "p": [
+          174.1,
+          58,
+          27
+        ],
+        "direction": [
+          -1,
+          0,
+          0
+        ],
+        "length": 12,
+        "nut_start": [
+          165.3,
+          58,
+          27
+        ]
+      },
+      {
+        "axis": "-X",
+        "center": [
+          171.8,
+          72,
+          27
+        ],
+        "screw": "M3 x 12",
+        "nut": "M3 hex, 5.8 mm AF pocket",
+        "washer": "M3",
+        "p": [
+          174.1,
+          72,
+          27
+        ],
+        "direction": [
+          -1,
+          0,
+          0
+        ],
+        "length": 12,
+        "nut_start": [
+          165.3,
+          72,
+          27
+        ]
+      },
+      {
+        "axis": "X",
+        "center": [
+          147,
+          -72,
+          27
+        ],
+        "screw": "M3 x 12",
+        "nut": "M3 hex, 5.8 mm AF pocket",
+        "washer": "M3",
+        "p": [
+          144.2,
+          -72,
+          27
+        ],
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "length": 12,
+        "nut_start": [
+          150.7,
+          -72,
+          27
+        ]
+      },
+      {
+        "axis": "X",
+        "center": [
+          147,
+          -58,
+          27
+        ],
+        "screw": "M3 x 12",
+        "nut": "M3 hex, 5.8 mm AF pocket",
+        "washer": "M3",
+        "p": [
+          144.2,
+          -58,
+          27
+        ],
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "length": 12,
+        "nut_start": [
+          150.7,
+          -58,
+          27
+        ]
+      },
+      {
+        "axis": "-X",
+        "center": [
+          171.8,
+          -72,
+          27
+        ],
+        "screw": "M3 x 12",
+        "nut": "M3 hex, 5.8 mm AF pocket",
+        "washer": "M3",
+        "p": [
+          174.1,
+          -72,
+          27
+        ],
+        "direction": [
+          -1,
+          0,
+          0
+        ],
+        "length": 12,
+        "nut_start": [
+          165.3,
+          -72,
+          27
+        ]
+      },
+      {
+        "axis": "-X",
+        "center": [
+          171.8,
+          -58,
+          27
+        ],
+        "screw": "M3 x 12",
+        "nut": "M3 hex, 5.8 mm AF pocket",
+        "washer": "M3",
+        "p": [
+          174.1,
+          -58,
+          27
+        ],
+        "direction": [
+          -1,
+          0,
+          0
+        ],
+        "length": 12,
+        "nut_start": [
+          165.3,
+          -58,
+          27
+        ]
+      }
+    ],
+    "assembly": [
+      "Print both housings and keepers in black and both lenses in white. Original visible light surfaces remain on the white parts.",
+      "Seat two M3 nuts in the rear pockets of each black lens seat. Place the white flange against the seat, fit the black keeper, and secure with two M3 x 12 screws and washers from the front.",
+      "Seat two M3 nuts in each cartridge plate. Attach each cartridge to the body receiver using two M3 x 12 screws and washers from the rear.",
+      "For lens service, remove the cartridge first, remove keeper screws and keeper, and lift the white lens out of its open seat. No glue or snap-fit is required."
+    ],
+    "bom": [
+      {
+        "item": "M3 x 12 socket screw",
+        "quantity": 8
+      },
+      {
+        "item": "M3 hex nut",
+        "quantity": 8
+      },
+      {
+        "item": "M3 washer",
+        "quantity": 8
+      }
+    ],
+    "mounts": [
+      {
+        "side": "L",
+        "cartridge_screws": [
+          {
+            "axis": "X",
+            "center": [
+              147,
+              58,
+              27
+            ],
+            "screw": "M3 x 12",
+            "nut": "M3 hex, 5.8 mm AF pocket",
+            "washer": "M3",
+            "p": [
+              144.2,
+              58,
+              27
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "length": 12,
+            "nut_start": [
+              150.7,
+              58,
+              27
+            ]
+          },
+          {
+            "axis": "X",
+            "center": [
+              147,
+              72,
+              27
+            ],
+            "screw": "M3 x 12",
+            "nut": "M3 hex, 5.8 mm AF pocket",
+            "washer": "M3",
+            "p": [
+              144.2,
+              72,
+              27
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "length": 12,
+            "nut_start": [
+              150.7,
+              72,
+              27
+            ]
+          }
+        ],
+        "lens_keeper_screws": [
+          {
+            "axis": "-X",
+            "center": [
+              171.8,
+              58,
+              27
+            ],
+            "screw": "M3 x 12",
+            "nut": "M3 hex, 5.8 mm AF pocket",
+            "washer": "M3",
+            "p": [
+              174.1,
+              58,
+              27
+            ],
+            "direction": [
+              -1,
+              0,
+              0
+            ],
+            "length": 12,
+            "nut_start": [
+              165.3,
+              58,
+              27
+            ]
+          },
+          {
+            "axis": "-X",
+            "center": [
+              171.8,
+              72,
+              27
+            ],
+            "screw": "M3 x 12",
+            "nut": "M3 hex, 5.8 mm AF pocket",
+            "washer": "M3",
+            "p": [
+              174.1,
+              72,
+              27
+            ],
+            "direction": [
+              -1,
+              0,
+              0
+            ],
+            "length": 12,
+            "nut_start": [
+              165.3,
+              72,
+              27
+            ]
+          }
+        ]
+      },
+      {
+        "side": "R",
+        "cartridge_screws": [
+          {
+            "axis": "X",
+            "center": [
+              147,
+              -72,
+              27
+            ],
+            "screw": "M3 x 12",
+            "nut": "M3 hex, 5.8 mm AF pocket",
+            "washer": "M3",
+            "p": [
+              144.2,
+              -72,
+              27
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "length": 12,
+            "nut_start": [
+              150.7,
+              -72,
+              27
+            ]
+          },
+          {
+            "axis": "X",
+            "center": [
+              147,
+              -58,
+              27
+            ],
+            "screw": "M3 x 12",
+            "nut": "M3 hex, 5.8 mm AF pocket",
+            "washer": "M3",
+            "p": [
+              144.2,
+              -58,
+              27
+            ],
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "length": 12,
+            "nut_start": [
+              150.7,
+              -58,
+              27
+            ]
+          }
+        ],
+        "lens_keeper_screws": [
+          {
+            "axis": "-X",
+            "center": [
+              171.8,
+              -72,
+              27
+            ],
+            "screw": "M3 x 12",
+            "nut": "M3 hex, 5.8 mm AF pocket",
+            "washer": "M3",
+            "p": [
+              174.1,
+              -72,
+              27
+            ],
+            "direction": [
+              -1,
+              0,
+              0
+            ],
+            "length": 12,
+            "nut_start": [
+              165.3,
+              -72,
+              27
+            ]
+          },
+          {
+            "axis": "-X",
+            "center": [
+              171.8,
+              -58,
+              27
+            ],
+            "screw": "M3 x 12",
+            "nut": "M3 hex, 5.8 mm AF pocket",
+            "washer": "M3",
+            "p": [
+              174.1,
+              -58,
+              27
+            ],
+            "direction": [
+              -1,
+              0,
+              0
+            ],
+            "length": 12,
+            "nut_start": [
+              165.3,
+              -58,
+              27
+            ]
+          }
+        ]
+      }
+    ],
+    "lenses": [
+      {
+        "side": "L",
+        "original_visible_geometry": "Rally_Headlamp_Lens_L",
+        "lens_flange_mm": [
+          3,
+          24,
+          8
+        ],
+        "keeper_mm": [
+          3,
+          24,
+          8
+        ],
+        "seat_to_lens_gap_mm": 0.3,
+        "lens_to_keeper_gap_mm": 0.3
+      },
+      {
+        "side": "R",
+        "original_visible_geometry": "Rally_Headlamp_Lens_R",
+        "lens_flange_mm": [
+          3,
+          24,
+          8
+        ],
+        "keeper_mm": [
+          3,
+          24,
+          8
+        ],
+        "seat_to_lens_gap_mm": 0.3,
+        "lens_to_keeper_gap_mm": 0.3
+      }
+    ],
+    "removable": true,
+    "washer_thickness_mm": 0.8
+  },
+  "omitted_original_accessory": "MEV_ProSight_Antenna_FRAME_READY:1",
+  "wing_revision": {
+    "model": "rally",
+    "omitted_original": "MEV_ProSight_Antenna_FRAME_READY:1",
+    "retained_original_components": 127,
+    "rear_wing": "Continuous center span; original span and angle retained. No aerodynamic-performance claim.",
+    "restored_antenna_openings": true,
+    "added_volume_mm3": 15921.07363170659,
+    "bounds": [
+      -186.00000010000008,
+      -100.56385395764919,
+      0.7499999000000201,
+      -57.998601309576785,
+      100.56385395764714,
+      106.54917372928118
+    ],
+    "valid": true,
+    "solid_count": 1
+  },
+  "smooth_rear_revision": {
+    "exposed_root_excess_mm3": 0.0,
+    "missing_wing_material_mm3": 0.0,
+    "volume_change_mm3": 513.6925438040344,
+    "wing": "Blade raised 1 mm, with no through-holes; unchanged posts clear beneath it.",
+    "mounting": "Exposed mount ends trimmed; structural carrier ribs, clamp seats and original posts retained.",
+    "tool_access": "Reach the rear M3 service screws with a short-leg 2.5 mm L hex key; prove fit and turning space on the physical prototype.",
+    "nominal_hex_key_checks": [
+      {
+        "service_axis": [
+          -167.5,
+          -32.75
+        ],
+        "shaft_radius_mm": 1.8,
+        "shaft_z_mm": [
+          43.2,
+          72
+        ],
+        "handle_length_mm": 60,
+        "handle_direction": [
+          -1,
+          0,
+          0
+        ],
+        "printed_or_original_intersections": false
+      },
+      {
+        "service_axis": [
+          -167.5,
+          32.75
+        ],
+        "shaft_radius_mm": 1.8,
+        "shaft_z_mm": [
+          43.2,
+          72
+        ],
+        "handle_length_mm": 60,
+        "handle_direction": [
+          -1,
+          0,
+          0
+        ],
+        "printed_or_original_intersections": false
+      }
+    ],
+    "bearing_seats_unchanged": true
+  },
+  "smooth_front_revision": {
+    "exposed_front_root_excess_mm3": 0.0,
+    "root_window_excess_mm3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "removed_material_mm3": 11.278722491158987,
+    "bearing_seats_unchanged": true,
+    "headlight_parts_unchanged": true,
+    "nominal_driver_checks": [
+      {
+        "service_axis": [
+          167.5,
+          -32.75
+        ],
+        "shaft_radius_mm": 1.8,
+        "shaft_z_mm": [
+          43.2,
+          103.2
+        ],
+        "printed_or_original_intersections": false
+      },
+      {
+        "service_axis": [
+          167.5,
+          32.75
+        ],
+        "shaft_radius_mm": 1.8,
+        "shaft_z_mm": [
+          43.2,
+          103.2
+        ],
+        "printed_or_original_intersections": false
+      }
+    ],
+    "mounting": "Front root ends trimmed flush with the styled surface or down to bearing-seat height. Functional post pads, screws and access openings retained."
+  },
+  "window_revision": {
+    "revision": "black window appearance preview",
+    "integral_shell_surfaces": true,
+    "separate_window_parts": 0,
+    "window_styling_regions": [
+      "Rally_Windscreen",
+      "Rally_Rear_Window",
+      "Rally_Side_Window_R",
+      "Rally_Side_Window_L"
+    ],
+    "appearance_rgb": [
+      0.012,
+      0.016,
+      0.024
+    ],
+    "existing_molded_contours_preserved": true,
+    "manufacturing_brep_sha256": {
+      "Rally_Rear_Module": "3a0c68e2d6786ec81c212934da2f97fca231c69c47b525332c569106dcc97bb4",
+      "Rally_Middle_Module": "4affe5fc6277d21e2aa0ed3aa17e5ea1d0cdf23db0629d9b7860f9961afe26c7",
+      "Rally_Front_Module": "48dca4cf075a38c5aa31b96a2c18ef6cc2a78eeefb1d2442aa17f8b8170e4558",
+      "Rally_Clamp_1_Outer": "f8f88754e8d310d24dbf60dba9940210f753f04e8e3bea51c5c962f129ff5c2f",
+      "Rally_Clamp_1_Inner": "c2e43f69b14b1eeba980f035de7013d82aebb2c745d384eb3531ae7cbe8a5a75",
+      "Rally_Clamp_2_Outer": "9d8daab139e66cad0cb168ae7f0aa558ef87b68b0de121d7cd1c65203abd035b",
+      "Rally_Clamp_2_Inner": "2e2022dd1d3b920c10c808c70eb47b9233ff504616cc3f7ca483c39664aaa19c",
+      "Rally_Clamp_3_Outer": "3ac3fda040d4a50883a18a225c10caa65dcd85bed67329afd182a37051b5dd64",
+      "Rally_Clamp_3_Inner": "736072fe84e2150e3f7f80923efc0acb6ce2ee52559ac67da6c3df8e1d5a2256",
+      "Rally_Clamp_4_Outer": "bfa56767032196d6ce99cc13a606160a1cf412879c88bf9ce9e8d9c1da7e8001",
+      "Rally_Clamp_4_Inner": "768cfc9c3c79857be9f10af5acb418c116acba42997f80a998b11d4e5331291f",
+      "Rally_Headlamp_Housing_L": "9f83ae0bdc333dac3b734289f28d7b4bcb819280e602dff435c80aeb059b9173",
+      "Rally_Headlamp_Lens_L": "d1cc461889092cce9f8799a814e8673c1e316c8ee32a3cb2a9120b1c00d2768d",
+      "Rally_Headlamp_Keeper_L": "f82cb019902db1e0b0e9a1520fa30f98d903c9b76185bb6ee05ea4371b83aed9",
+      "Rally_Headlamp_Housing_R": "42a9034340f6452dbe18acb93de982c098411f6b0ffd756bc91ec2fee3a4bd28",
+      "Rally_Headlamp_Lens_R": "d133dd71c2a5b5cfb7090f97da4a753956c7cbed68e39fead57a08ba95486895",
+      "Rally_Headlamp_Keeper_R": "b673bde67a013b50f4f4bbb9473fae086ee1a15954c8868478450c369bd53a68"
+    },
+    "geometry_changed": false,
+    "formula_open_cockpit_preserved": false,
+    "instructions": "Windows appear black in Sophikart previews. Keep the continuous shell surface intact; add black vinyl decals or paint to the molded outlines after printing."
+  }
+}
