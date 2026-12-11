@@ -166,7 +166,7 @@
     const engineeringOnly = window.PFX_CONFIG?.workflowScope === 'engineering';
     const categories = [
       { id: 'learning', title: '教育课程', modules: ['fab'] },
-      { id: 'robotics', title: '机器人设计', modules: ['karting', 'rc', 'sophirobot', 'tanyuan', 'ae', 'sophicarv2'] },
+      { id: 'robotics', title: '机器人设计', modules: ['karting', 'rc', 'sophiatom', 'sophirobot', 'tanyuan', 'ae', 'sophicarv2'] },
       { id: 'simulation', title: '仿真验证', modules: ['hil', 'sophikart', 'cfd', 'traffic-scene-lab'] },
       { id: 'manufacturing', title: '工程制造', modules: ['pen', 'pcb', 'airless-tire', 'sophicar-formate', 'stlquote', 'weld', 'mooncake'] },
       { id: 'creative', title: '创作体验', modules: ['ducko', 'santi', 'drone-formation'] }
@@ -265,6 +265,7 @@ ${engineeringOnly ? `
         ${projectCard("pen", "Pen 个性化刻字笔", "自定义刻字，浏览器内生成笔身 STL，支持空白笔身与多语言界面。", "pen/", "design_services", "在线设计")}
         ${projectCard("karting", "Karting 卡丁车外观配置", "调整车身尺寸、挡泥板与配色，查看转向、悬架和装配间隙。", "karting/", "design_services", "在线设计")}
         ${projectCard("rc", "SophiRC 遥控车设计", "六款遥控车三维预览、尺寸设计实验室及车壳与底盘 CAD 下载。", "rc/", "design_services", "在线设计")}
+        ${projectCard("sophiatom", "SophiAtom 舵机小车工作台", "调整底盘和车轮、查看装配动画、搭建顶板附件，并导出 STEP。", "sophiatom/", "smart_toy", "在线工作台")}
         ${projectCard("skatechassis", "SkateChassis 机器人工作台", "参数设计、BOM 核价、报价、协作 PRD 与 ROS / Fusion 工程导出。", "http://127.0.0.1:4173/", "smart_toy", "点击自动启动本机服务")}
         ${engineeringOnly ? '' : `
         <a class="workflow-card" data-module="prd" data-status="ready" href="prd/prd.html">

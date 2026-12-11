@@ -18,7 +18,7 @@ function cards(base) {
 test('hosted cards use shipped entries and the designated external project sites', async () => {
   for (const base of ['https://sophimotion.github.io/workflow/', 'https://example.com/tools/workflow/', 'https://sophistudio.com/']) {
     const links = cards(base);
-    assert.equal(links.length, 21);
+    assert.equal(links.length, 22);
     assert.equal(links.some(({ id }) => id === 'skatechassis'), false);
     for (const { id, href } of links) {
       const externalProjects = {
@@ -53,6 +53,17 @@ test('AE card preserves its project query at hosted and local entries', () => {
     const ae = cards(base).find(({ id }) => id === 'ae');
     assert.equal(ae.href, `${base}ae/?project=public-sophicore-wave`);
   }
+});
+
+test('SophiAtom opens its shipped workbench and uses a project screenshot', async () => {
+  for (const base of ['https://sophistudio.com/', 'https://sophimotion.github.io/workflow/']) {
+    assert.equal(cards(base).find(({ id }) => id === 'sophiatom').href, `${base}sophiatom/`);
+  }
+  await access(resolve(root, 'assets/workflow-previews/sophiatom.jpg'));
+  const html = await readFile(resolve(root, 'sophiatom/index.html'), 'utf8');
+  const entry = html.match(/<script type="module" crossorigin src="\.\/(assets\/[^"]+\.js)"><\/script>/)?.[1];
+  assert.ok(entry, 'the hosted app must load its build from a relative URL');
+  await access(resolve(root, 'sophiatom', entry));
 });
 
 // Validate the deployed artifact rather than a second copy of its physics model.
