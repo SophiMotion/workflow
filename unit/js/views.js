@@ -257,6 +257,7 @@ ${engineeringOnly ? `
       <div class="workflow-rail engineering-rail">
     `}
         ${projectCard("fab", "Fab 科技学习", "校园问题驱动的科学探究，连接 20 周课程、数字制造、历届作品与建模竞赛。", "fab/", "school", "课程与项目实践")}
+        ${projectCard("sophiatom", "SophiAtom 舵机小车工作台", "调整底盘和车轮、查看装配动画、搭建顶板附件，并导出 STEP。", "sophiatom/", "smart_toy", "在线工作台")}
         ${projectCard("sophirobot", "SophiRobot V2 三维机器人工作台", "机器人参数与外观配置、关节动作预览、BOM 报价及 STEP 模型导出。", "https://sophimotion.github.io/sophirobotv2/", "precision_manufacturing", "在线工作台")}
         ${projectCard("tanyuan", "FoldBot 折叠机器人模拟控制台", "履带底盘驱动、双板折叠与六轴机械臂姿态模拟，支持三维预览和离线体验。", "https://sophimotion.github.io/tanyuan/?v=20261020-camera-v3", "smart_toy", "浏览器模拟 · 无需连接实物")}
         ${projectCard("ae", "AE · Auto Engineering", "机器人需求梳理、硬件选型、接线与程序设计，提供三维预览和部署流程体验。", "ae/?project=public-sophicore-wave", "account_tree", "公开体验版")}
@@ -265,7 +266,6 @@ ${engineeringOnly ? `
         ${projectCard("pen", "Pen 个性化刻字笔", "自定义刻字，浏览器内生成笔身 STL，支持空白笔身与多语言界面。", "pen/", "design_services", "在线设计")}
         ${projectCard("karting", "Karting 卡丁车外观配置", "调整车身尺寸、挡泥板与配色，查看转向、悬架和装配间隙。", "karting/", "design_services", "在线设计")}
         ${projectCard("rc", "SophiRC 遥控车设计", "六款遥控车三维预览、尺寸设计实验室及车壳与底盘 CAD 下载。", "rc/", "design_services", "在线设计")}
-        ${projectCard("sophiatom", "SophiAtom 舵机小车工作台", "调整底盘和车轮、查看装配动画、搭建顶板附件，并导出 STEP。", "sophiatom/", "smart_toy", "在线工作台")}
         ${projectCard("skatechassis", "SkateChassis 机器人工作台", "参数设计、BOM 核价、报价、协作 PRD 与 ROS / Fusion 工程导出。", "http://127.0.0.1:4173/", "smart_toy", "点击自动启动本机服务")}
         ${engineeringOnly ? '' : `
         <a class="workflow-card" data-module="prd" data-status="ready" href="prd/prd.html">
