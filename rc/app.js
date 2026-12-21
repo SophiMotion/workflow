@@ -5,16 +5,18 @@ const status=document.querySelector('#viewer-status');
 const fallback=document.querySelector('#fallback');
 const cameras={front:'45deg 65deg 105%',rear:'225deg 65deg 105%',side:'0deg 85deg 105%',reset:'45deg 65deg 105%'};
 const models={
+ kart:{src:'sophikart-kart.glb?v=kart-20',chassisSrc:'sophikart-chassis.glb?v=exterior-only-20261029-r29',fullSrc:'sophikart-kart-full.glb?v=kart-20',prefix:'kart',step:'Kart_Exterior_Only.zip',count:20,title:'Kart',edition:'KART',heading:'Small scale.<br><em>Kart</em><br>character.',description:'Round headlights and red taillights frame the curved body. The front arches leave room for steering, and the cockpit sits 36 mm below the rim.'},
  cybertruck:{src:'sophikart-cybertruck.glb?v=cyber-32',chassisSrc:'sophikart-cybertruck-chassis.glb?v=cyber-32',fullSrc:'sophikart-cybertruck-full.glb?v=cyber-32',prefix:'cybertruck',step:'Cybertruck_Exterior_Only.zip?v=organized-1',count:12,title:'Cybertruck',edition:'CYBERTRUCK INSPIRED',heading:'Sharp lines.<br><em>Cyber</em><br>character.',description:'Cybertruck-inspired wedge body, angular wheel arches, forward roof apex, one uninterrupted rear-roof slope, and framed trapezoidal side windows, a blueprint-shaped front with a straight centre and softened tapered corners, a continuous matching front light bar and a one-piece black lower bumper with an integrated open-slot grille. Sloping rear deck, angled tailgate and a separate black bumper with a rising lower edge. Two body sections around the unchanged original chassis.'},
  original:{src:'sophikart-original.glb?v=modular-release-r1',prefix:'original',step:'MEV_Original_Styled_00.step',count:15,title:'Original',edition:'ORIGINAL',heading:'Small scale.<br><em>Original</em><br>character.',description:'Original MEV2018 body panels, wheels and trim. All 143 components stay unchanged in shape and position.'},
  track:{src:'sophikart.glb?v=exterior-only-20261029-r29',chassisSrc:'sophikart-chassis.glb?v=exterior-only-20261029-r29',fullSrc:'sophikart-track-full.glb?v=exterior-only-20261029-r29',prefix:'track',step:'Track_Exterior_Only.zip?v=organized-1',count:12,title:'Track',edition:'TRACK',heading:'Small scale.<br><em>Track</em><br>attitude.',description:'Two body halves, reinforced window frames, an integrated rear spoiler and separate lights and windows.'},
  formula:{src:'sophikart-formula.glb?v=exterior-only-20261029-r29',chassisSrc:'sophikart-formula-chassis.glb?v=exterior-only-20261029-r29',fullSrc:'sophikart-formula-full.glb?v=exterior-only-20261029-r29',prefix:'formula',step:'Formula_Exterior_Only.zip?v=organized-1',count:3,title:'Formula',edition:'FORMULA',heading:'Small scale.<br><em>Formula</em><br>attitude.',description:'Tapered nose, sculpted sidepods, an enclosed rear fairing and wing stays.'},
- rally:{src:'sophikart-rally.glb?v=raid-42',chassisSrc:'sophikart-rally-chassis.glb?v=exterior-only-20261029-r29',fullSrc:'sophikart-rally-full.glb?v=raid-42',prefix:'rally',step:'Rally_Exterior_Only.zip?v=organized-1',count:20,title:'Rally',edition:'RALLY',heading:'Small scale.<br><em>Rally</em><br>spirit.',description:'Rally raid preview: taller cabin, rounded edges, two shell sections and a recessed grille. Download the current Rally exterior kit.'},
+ rally:{src:'sophikart-rally.glb?v=raid-43',chassisSrc:'sophikart-rally-chassis.glb?v=exterior-only-20261029-r29',fullSrc:'sophikart-rally-full.glb?v=raid-43',prefix:'rally',step:'Rally_Exterior_Only.zip?v=raid-43',count:22,title:'Rally',edition:'RALLY',heading:'Small scale.<br><em>Rally</em><br>spirit.',description:'Rally raid preview: taller cabin, rounded edges, two shell sections and a recessed grille. Download the current Rally exterior kit.'},
  retro:{src:'sophikart-retro.glb?v=exterior-only-20261029-r29',chassisSrc:'sophikart-retro-chassis.glb?v=exterior-only-20261029-r29',fullSrc:'sophikart-retro-full.glb?v=exterior-only-20261029-r29',prefix:'retro',step:'Retro_Exterior_Only.zip?v=organized-1',count:7,title:'Retro GT',edition:'RETRO GT',heading:'Small scale.<br><em>Retro GT</em><br>character.',description:'Curved coupe bodywork, round headlights and a compact ducktail.'}
 };
 let activeModel='track',failed=false,exploded=0,motionFrame=0,motionReady=false,cameraView='front',bodyworkHidden=false,previewMode='full';
 const bodyworkToggle=document.querySelector('#bodywork-toggle');
 const previewModeControl=document.querySelector('#preview-mode');
+let customPaint=false;
 let selectedPaint='#808080';
 const defaultFinishes={};
 let paintReady=false,paintMaterial=null;
@@ -40,7 +42,7 @@ function applyPaint(){
  }
  syncPaint();
 }
-paintButtons.forEach(button=>button.addEventListener('click',()=>{selectedPaint=button.dataset.paint;applyPaint();}));
+paintButtons.forEach(button=>button.addEventListener('click',()=>{customPaint=true;selectedPaint=button.dataset.paint;applyPaint();}));
 function syncBodywork(){
  bodyworkToggle.hidden=activeModel!=='original';bodyworkToggle.textContent=bodyworkHidden?'Show bodywork':'Hide bodywork';
  bodyworkToggle.setAttribute('aria-pressed',String(bodyworkHidden));
@@ -121,12 +123,17 @@ function setCamera(name){
  cameraView=name==='reset'?'front':name;
  const cameraSelect=document.querySelector('#camera-view');
  if(cameraSelect)cameraSelect.value=cameraView;
- if(failed){fallback.src=`./assets/${models[activeModel].prefix}_${name==='reset'?'front':name}.png?v=exterior-only-20261029-r29`;fallback.alt=`${name==='reset'?'Front':name} CAD preview of SophiRC ${activeModel}`;}
- else{const radius=activeModel==='original'&&bodyworkHidden?85:activeModel==='formula'?previewMode==='full'?105:85:previewMode==='full'?125:105;car.cameraOrbit=cameras[name].replace('105%',`${radius+exploded*50}%`);car.cameraTarget=exploded>0?`auto ${60+exploded*60}m auto`:'auto auto auto';if(name==='reset')requestAnimationFrame(()=>car.jumpCameraToGoal?.());else if(matchMedia('(prefers-reduced-motion: reduce)').matches)car.jumpCameraToGoal?.();}
+ if(failed){fallback.src=`./assets/${models[activeModel].prefix}_${name==='reset'?'front':name}.png?v=raid-43`;fallback.alt=`${name==='reset'?'Front':name} CAD preview of SophiRC ${activeModel}`;}
+ else{const radius=activeModel==='original'&&bodyworkHidden?85:activeModel==='formula'?previewMode==='full'?105:85:previewMode==='full'?125:105;car.cameraOrbit=(activeModel==='kart'&&['front','reset'].includes(name)?'58deg 70deg 105%':cameras[name]).replace('105%',`${radius+exploded*50}%`);car.cameraTarget=exploded>0?`auto ${60+exploded*60}m auto`:'auto auto auto';if(name==='reset')requestAnimationFrame(()=>car.jumpCameraToGoal?.());else if(matchMedia('(prefers-reduced-motion: reduce)').matches)car.jumpCameraToGoal?.();}
  document.querySelectorAll('[data-camera]').forEach(button=>{if(button.dataset.camera!=='reset')button.setAttribute('aria-pressed',String(button.dataset.camera===(name==='reset'?'front':name)));});
 }
 function selectModel(name){
  const model=models[name],changed=activeModel!==name;
+ if(changed){
+  models[activeModel].viewMode=previewMode;
+  previewMode=model.viewMode??(name==='kart'?'shell':'full');
+ }
+ if(changed&&!customPaint)selectedPaint=name==='kart'?'#002FA7':'#808080';
  activeModel=name;
  document.body.dataset.design=name;
  car.exposure=name==='original'?0.95:1.2;
@@ -151,7 +158,7 @@ function selectModel(name){
   document.querySelector('.progress-track').hidden=false;
   document.querySelector('#load-progress').style.width='0%';
   document.querySelector('#orbit-hint').innerHTML='Drag to orbit <span class="dot">·</span> Scroll to zoom';
-  car.poster=`./assets/${model.prefix}_front.png?v=exterior-only-20261029-r29`;
+  car.poster=`./assets/${model.prefix}_front.png?v=raid-43`;
   fallback.src=car.poster;
   loadViewer();
   setCamera('front');
@@ -159,8 +166,8 @@ function selectModel(name){
 }
 function navigate(){
  const route=location.hash.slice(1);
- const name=['original','formula','rally','retro','cybertruck'].includes(route)?'model':['model','concept','files','assembly'].includes(route)?route:'model';
- if(['original','formula','rally','retro','cybertruck'].includes(route))selectModel(route);
+ const name=['original','formula','rally','retro','cybertruck','kart'].includes(route)?'model':['model','concept','files','assembly'].includes(route)?route:'model';
+ if(['original','formula','rally','retro','cybertruck','kart'].includes(route))selectModel(route);
  else if(route==='model')selectModel('track');
  views.forEach(view=>view.hidden=view.id!==name);
  navLinks.forEach(link=>{const active=link.hash==='#'+name||(name==='assembly'&&link.hash==='#files');link.classList.toggle('active',active);if(active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});

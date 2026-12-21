@@ -192,9 +192,9 @@
     {
       "name": "Rally_Taillight-53",
       "size_mm": [
-        7.5,
-        39.0,
-        21.0
+        10.3,
+        29.75,
+        14.084
       ],
       "step": "Rally_Taillight-53.step",
       "stl": "Rally_Taillight-53.stl"
@@ -202,9 +202,9 @@
     {
       "name": "Rally_Taillight53",
       "size_mm": [
-        7.5,
-        39.0,
-        21.0
+        10.3,
+        29.75,
+        14.084
       ],
       "step": "Rally_Taillight53.step",
       "stl": "Rally_Taillight53.stl"
@@ -218,6 +218,26 @@
       ],
       "step": "Rally_Windscreen.step",
       "stl": "Rally_Windscreen.stl"
+    },
+    {
+      "name": "Rally_Taillight_Bezel_R",
+      "step": "Rally_Taillight_Bezel_R.step",
+      "stl": "Rally_Taillight_Bezel_R.stl",
+      "size_mm": [
+        7.9,
+        35.875,
+        20.4
+      ]
+    },
+    {
+      "name": "Rally_Taillight_Bezel_L",
+      "step": "Rally_Taillight_Bezel_L.step",
+      "stl": "Rally_Taillight_Bezel_L.stl",
+      "size_mm": [
+        7.9,
+        35.875,
+        20.4
+      ]
     }
   ]
 }

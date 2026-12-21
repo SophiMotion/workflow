@@ -1,0 +1,66 @@
+name: Sync SophiRC
+on:
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: sync-sophirc
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    if: github.repository == 'SophiMotion/workflow' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Compare published and source revisions
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          current=$(gh api 'repos/SophiMotion/workflow/contents/rc/deployment-manifest.json?ref=main' -H 'Accept: application/vnd.github.raw+json' | jq -er .commit)
+          latest=$(git ls-remote --exit-code https://github.com/SophiMotion/rc.git refs/heads/main | cut -f1)
+          [[ "$latest" =~ ^[a-f0-9]{40}$ ]]
+          if [[ "$current" != "$latest" ]]; then echo "sha=$latest" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.sha
+        with:
+          ref: main
+          path: site
+          sparse-checkout: |
+            rc
+            .github
+
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.sha
+        with:
+          repository: SophiMotion/rc
+          ref: ${{ steps.check.outputs.sha }}
+          path: source
+          persist-credentials: false
+
+      - name: Verify and publish managed files
+        if: steps.check.outputs.sha
+        working-directory: site
+        run: |
+          set -euo pipefail
+          python3 .github/sync_rc.py ../source
+          git add -f -A -- rc/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Sync SophiRC $(git -C ../source rev-parse --short HEAD)"
+          git push origin HEAD:main
+
+      # Pushes made with GITHUB_TOKEN need an explicit Pages build.
+      - name: Rebuild GitHub Pages
+        if: steps.check.outputs.sha || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/SophiMotion/workflow/pages/builds

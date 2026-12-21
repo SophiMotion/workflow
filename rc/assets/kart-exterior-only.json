@@ -1,0 +1,205 @@
+{
+  "title": "Kart",
+  "parts": [
+    {
+      "name": "Kart_Rear_Fender_L",
+      "size_mm": [
+        99.66,
+        41.02,
+        42.17
+      ],
+      "step": "Kart_Rear_Fender_L.step",
+      "stl": "Kart_Rear_Fender_L.stl"
+    },
+    {
+      "name": "Kart_Rear_Fender_R",
+      "size_mm": [
+        99.66,
+        41.02,
+        42.17
+      ],
+      "step": "Kart_Rear_Fender_R.step",
+      "stl": "Kart_Rear_Fender_R.stl"
+    },
+    {
+      "name": "Kart_Front_Fender_L",
+      "size_mm": [
+        110.4,
+        42.93,
+        46.47
+      ],
+      "step": "Kart_Front_Fender_L.step",
+      "stl": "Kart_Front_Fender_L.stl"
+    },
+    {
+      "name": "Kart_Front_Fender_R",
+      "size_mm": [
+        110.4,
+        42.93,
+        46.47
+      ],
+      "step": "Kart_Front_Fender_R.step",
+      "stl": "Kart_Front_Fender_R.stl"
+    },
+    {
+      "name": "Kart_Front_Bumper",
+      "size_mm": [
+        30.03,
+        117.97,
+        19.8
+      ],
+      "step": "Kart_Front_Bumper.step",
+      "stl": "Kart_Front_Bumper.stl"
+    },
+    {
+      "name": "Kart_Front_Lamp_Housing_L",
+      "size_mm": [
+        23.11,
+        30.01,
+        30.5
+      ],
+      "step": "Kart_Front_Lamp_Housing_L.step",
+      "stl": "Kart_Front_Lamp_Housing_L.stl"
+    },
+    {
+      "name": "Kart_Front_Lamp_Lens_L",
+      "size_mm": [
+        24.07,
+        24.55,
+        22.5
+      ],
+      "step": "Kart_Front_Lamp_Lens_L.step",
+      "stl": "Kart_Front_Lamp_Lens_L.stl"
+    },
+    {
+      "name": "Kart_Front_Lamp_Housing_R",
+      "size_mm": [
+        23.11,
+        30.01,
+        30.5
+      ],
+      "step": "Kart_Front_Lamp_Housing_R.step",
+      "stl": "Kart_Front_Lamp_Housing_R.stl"
+    },
+    {
+      "name": "Kart_Front_Lamp_Lens_R",
+      "size_mm": [
+        24.07,
+        24.55,
+        22.5
+      ],
+      "step": "Kart_Front_Lamp_Lens_R.step",
+      "stl": "Kart_Front_Lamp_Lens_R.stl"
+    },
+    {
+      "name": "Kart_Rear_Lamp_Housing_L",
+      "size_mm": [
+        13.0,
+        26.5,
+        26.5
+      ],
+      "step": "Kart_Rear_Lamp_Housing_L.step",
+      "stl": "Kart_Rear_Lamp_Housing_L.stl"
+    },
+    {
+      "name": "Kart_Rear_Lamp_Lens_L",
+      "size_mm": [
+        16.4,
+        18.5,
+        18.5
+      ],
+      "step": "Kart_Rear_Lamp_Lens_L.step",
+      "stl": "Kart_Rear_Lamp_Lens_L.stl"
+    },
+    {
+      "name": "Kart_Rear_Lamp_Housing_R",
+      "size_mm": [
+        13.0,
+        26.5,
+        26.5
+      ],
+      "step": "Kart_Rear_Lamp_Housing_R.step",
+      "stl": "Kart_Rear_Lamp_Housing_R.stl"
+    },
+    {
+      "name": "Kart_Rear_Lamp_Lens_R",
+      "size_mm": [
+        16.4,
+        18.5,
+        18.5
+      ],
+      "step": "Kart_Rear_Lamp_Lens_R.step",
+      "stl": "Kart_Rear_Lamp_Lens_R.stl"
+    },
+    {
+      "name": "Kart_Body_Front",
+      "size_mm": [
+        181.0,
+        118.0,
+        78.0
+      ],
+      "step": "Kart_Body_Front.step",
+      "stl": "Kart_Body_Front.stl"
+    },
+    {
+      "name": "Kart_Body_Rear",
+      "size_mm": [
+        181.0,
+        118.0,
+        78.0
+      ],
+      "step": "Kart_Body_Rear.step",
+      "stl": "Kart_Body_Rear.stl"
+    },
+    {
+      "name": "Kart_Hood_Stripe",
+      "size_mm": [
+        103.0,
+        22.0,
+        16.92
+      ],
+      "step": "Kart_Hood_Stripe.step",
+      "stl": "Kart_Hood_Stripe.stl"
+    },
+    {
+      "name": "Kart_Logo_Badge",
+      "size_mm": [
+        4.6,
+        42.25,
+        26.65
+      ],
+      "step": "Kart_Logo_Badge.step",
+      "stl": "Kart_Logo_Badge.stl"
+    },
+    {
+      "name": "Kart_Windscreen_Frame",
+      "size_mm": [
+        37.53,
+        101.0,
+        32.8
+      ],
+      "step": "Kart_Windscreen_Frame.step",
+      "stl": "Kart_Windscreen_Frame.stl"
+    },
+    {
+      "name": "Kart_Windscreen_Insert",
+      "size_mm": [
+        27.01,
+        89.28,
+        27.01
+      ],
+      "step": "Kart_Windscreen_Insert.step",
+      "stl": "Kart_Windscreen_Insert.stl"
+    },
+    {
+      "name": "Kart_Cockpit_Tray",
+      "size_mm": [
+        107.2,
+        91.2,
+        35.4
+      ],
+      "step": "Kart_Cockpit_Tray.step",
+      "stl": "Kart_Cockpit_Tray.stl"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 export const designs = {
  cybertruck: {label:'Cybertruck',prefix:'Cybertruck_',file:'sophikart-cybertruck-full.glb?v=cyber-32'},
  track: {label:'Track',prefix:'Track_',file:'sophikart-track-full.glb?v=exterior-only-20261029-r29'},
- rally: {label:'Rally',prefix:'Rally_',file:'sophikart-rally-full.glb?v=raid-42'}
+ rally: {label:'Rally',prefix:'Rally_',file:'sophikart-rally-full.glb?v=raid-43'}
 };
 export function readGlb(buffer) {
  const view=new DataView(buffer);
