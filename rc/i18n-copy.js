@@ -1,4 +1,6 @@
 window.SophiRCTranslations = `
+Round headlights and red taillights frame the curved body. The front arches leave room for steering, and the cockpit sits 36 mm below the rim.|圆形前灯和红色尾灯点缀弧形车身，前轮拱为转向留出空间，驾驶舱底部低于边缘 36 毫米。|丸いヘッドライトと赤いテールライトがボディの曲線を引き立てます。前輪の操舵スペースを確保し、コックピットの床を縁から36 mm下げました。|둥근 헤드라이트와 빨간 후미등이 차체의 곡선을 살립니다. 앞바퀴가 회전할 공간을 확보하고 운전석 바닥을 가장자리보다 36 mm 낮췄습니다.
+Join the body halves, then glue the cockpit tray from underneath with the shallow end toward the windshield. Use the full-size SVG in the Clear folder to cut the 1 mm windshield insert.|先拼合前后车身，再从内侧粘贴驾驶舱托盘，浅端朝向挡风玻璃。使用 Clear 文件夹中的等比例 SVG 模板裁切 1 毫米挡风玻璃透明片。|前後のボディを接合し、トレイの浅い側を前に向けて裏側から接着します。Clear フォルダの原寸 SVG で厚さ 1 mm の透明板を切ります。|앞뒤 차체를 연결한 뒤 트레이의 얕은 쪽이 앞유리를 향하도록 아래에서 접착하세요. Clear 폴더의 실물 크기 SVG로 1 mm 앞유리 패널을 자르세요.
 Design overview|设计概览|デザイン概要|디자인 개요
 Body sections|车身分段|ボディ分割数|차체 분할 수
 Exterior parts|外壳零件|外装部品|외장 부품
@@ -19,7 +21,7 @@ Download ZIP|下载 ZIP|ZIP をダウンロード|ZIP 다운로드
 Download shell|下载外壳|外装をダウンロード|외장 다운로드
 Download shell + chassis|下载外壳与底盘|外装とシャーシをダウンロード|외장 및 섀시 다운로드
 Download your design|下载您的设计|デザインをダウンロード|디자인 다운로드
-Choose a shell package or a complete shell + chassis package for any of the six designs.|六款设计均可选择外壳包或完整的外壳与底盘包。|6 種のデザインから外装パッケージ、または外装とシャーシのパッケージを選べます。|6개 디자인 모두 외장 패키지 또는 외장과 섀시 패키지를 선택할 수 있습니다.
+Choose a shell package or a complete shell + chassis package for any of the seven designs.|七款设计均可选择外壳包或完整的外壳与底盘包。|7 種のデザインから外装パッケージ、または外装とシャーシのパッケージを選べます。|7개 디자인 모두 외장 패키지 또는 외장과 섀시 패키지를 선택할 수 있습니다.
 Shell packages contain the current body panels and exterior inserts, including lamps and windows where supplied. Shell + chassis packages include the same shell files plus the matching original mechanical assembly. Parts keep their assembly positions.|外壳包包含当前车身面板与外部嵌件，包括设计所提供的灯具和车窗。外壳与底盘包在相同外壳文件基础上加入匹配的原始机械总成。零件保留装配位置。|外装パッケージには現行のボディパネルと外装部品、設計に含まれるライトや窓を収録。外装＋シャーシには同じ外装と対応する元の機械アセンブリが入ります。部品は組み立て位置を保持します。|외장 패키지에는 현재 차체 패널과 외장 부품 및 해당 디자인의 조명과 창문이 포함됩니다. 외장 + 섀시에는 동일한 외장과 대응하는 기존 기계 조립체가 포함됩니다. 부품은 조립 위치를 유지합니다.
 ZIP packages with STEP CAD files. Shell includes its exterior pieces; the combined package adds the matching chassis, wheels and an assembled STEP.|含 STEP CAD 文件的 ZIP 包。外壳包提供外部零件；组合包增加匹配的底盘、车轮及装配 STEP。|STEP CAD 入りの ZIP。外装パッケージは外装部品、複合パッケージは対応するシャーシ、ホイール、組み立て済み STEP も含みます。|STEP CAD 파일이 담긴 ZIP. 외장에는 외장 부품이, 통합 패키지에는 섀시, 바퀴 및 조립 STEP이 추가됩니다.
 These downloads use the base dimensions. For the Cybertruck 411 x 206 x 129 mm STEP preset, use Adjust dimensions. Other custom dimensions remain previews.|这些下载使用基础尺寸。Cybertruck 411 x 206 x 129 mm STEP 预设请在“调整尺寸”中获取。其他自定义尺寸仍供预览。|これらは基本寸法です。Cybertruck の 411 x 206 x 129 mm STEP は「寸法を調整」から取得できます。他の任意寸法はプレビューです。|이 다운로드는 기본 치수를 사용합니다. Cybertruck 411 x 206 x 129 mm STEP은 치수 조정에서 받으세요. 다른 사용자 치수는 미리보기입니다.

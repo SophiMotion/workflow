@@ -249,7 +249,7 @@ The exterior file list could not load. Reload the page or use the ZIP download.|
   function init() {
     const control = document.createElement('label');
     control.className = 'language-control';
-    control.innerHTML = '<span aria-hidden="true">◎</span><select id="site-language" aria-label="Language"><option value="en" lang="en">English</option><option value="zh-CN" lang="zh-CN">简体中文</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option></select>';
+    control.innerHTML = '<span aria-hidden="true">◎</span><select id="site-language" aria-label="Language"><option value="en" lang="en">English</option><option value="zh-CN" lang="zh-CN">中文</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option></select>';
     const header = document.querySelector('.site-header');
     if (header) header.insertBefore(control, header.querySelector('.theme-control'));
     else document.querySelector('aside').prepend(control);
